@@ -1,0 +1,288 @@
+{
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "gallery": "Gallery",
+    "previous": "Previous",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause"
+  },
+  "header": {
+    "logo": "Placeholder Logo",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "about": "About",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "gallery": "Gallery"
+    },
+    "cta": "Contact Us",
+    "language": {
+      "en": "EN",
+      "es": "ES"
+    }
+  },
+  "footer": {
+    "about": "Placeholder description for the business. This is mock text.",
+    "quick_links": {
+      "title": "Quick Links",
+      "home": "Home",
+      "services": "Services",
+      "about": "About",
+      "contact": "Contact",
+      "faq": "FAQ"
+    },
+    "services": {
+      "title": "Services",
+      "service1": "Generic Service 1",
+      "service2": "Generic Service 2",
+      "service3": "Generic Service 3"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "contact": {
+      "title": "Contact",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@ejemplo.com"
+    },
+    "crescendo": "Powered by Crescendo Marketing",
+    "copyright": "© {{year}} Placeholder Business. All rights reserved.",
+    "copyright_rights": "All rights reserved.",
+    "about_description": "Placeholder description for the business. This is mock text.",
+    "marketing_by": "Marketing by"
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "Satisfied Clients",
+    "subtitle": "Discover why hundreds of clients trust our services every day."
+  },
+  "floating": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "scroll_top": "Scroll to top"
+  },
+  "home": {
+    "hero": {
+      "title": "Placeholder Hero Title",
+      "subtitle": "Placeholder subtitle for the hero section.",
+      "cta": "Learn More",
+      "badge": "Official Partner",
+      "greeting": "Welcome",
+      "social_proof": {
+        "clients_count": "+500",
+        "clients_text": "happy clients"
+      },
+      "floating_cards": {
+        "rating": {
+          "label": "Rating",
+          "value": "4.9/5"
+        },
+        "experience": {
+          "label": "Experience",
+          "value": "10+ years"
+        },
+        "projects": {
+          "label": "Projects",
+          "value": "500+"
+        }
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Placeholder description for services section.",
+      "cta": "View All Services"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Placeholder description for FAQ section.",
+      "cta": "See All FAQs"
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "Placeholder description for contact section.",
+      "cta": "Contact Us"
+    },
+    "gallery_preview": {
+      "title": "Our Gallery",
+      "subtitle": "Explore our work and see what we can do for you.",
+      "cta": "View Full Gallery"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Discover how we can help you achieve your goals.",
+    "cta": "Request Information",
+    "service1": {
+      "title": "Generic Service 1",
+      "description": "Placeholder description for generic service 1."
+    },
+    "service2": {
+      "title": "Generic Service 2",
+      "description": "Placeholder description for generic service 2."
+    },
+    "service3": {
+      "title": "Generic Service 3",
+      "description": "Placeholder description for generic service 3."
+    },
+    "header": {
+      "title": "Our Services",
+      "subtitle": "Placeholder description for services page."
+    },
+    "cards": [
+      {
+        "title": "Generic Service 1",
+        "description": "Placeholder description for generic service 1.",
+        "cta": "Request Quote"
+      },
+      {
+        "title": "Generic Service 2",
+        "description": "Placeholder description for generic service 2.",
+        "cta": "Request Quote"
+      },
+      {
+        "title": "Generic Service 3",
+        "description": "Placeholder description for generic service 3.",
+        "cta": "Request Quote"
+      }
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "seo_title": "{{name}} - About Us",
+    "seo_description": "Learn about our mission, vision, and values.",
+    "description": "Placeholder description about the business. This is mock text that should be replaced with real information from information.md.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "Placeholder mission statement. This is mock text that should be replaced with real information about what drives our business."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "Placeholder vision statement. This is mock text that should be replaced with real information about our future goals."
+    },
+    "values": {
+      "title": "Our Values",
+      "items": [
+        { "name": "Quality", "description": "We deliver excellence in everything we do." },
+        { "name": "Integrity", "description": "Honesty and transparency guide our actions." },
+        { "name": "Customer Focus", "description": "Your satisfaction is our top priority." }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Placeholder description for FAQ page.",
+    "items": [
+      {
+        "question": "What is the process for buying a property?",
+        "answer": "Placeholder answer for the buying process question."
+      },
+      {
+        "question": "How long does it take to sell a property?",
+        "answer": "Placeholder answer for the selling timeline question."
+      },
+      {
+        "question": "What are your fees for investment advisory?",
+        "answer": "Placeholder answer for the fees question."
+      },
+      {
+        "question": "Do you offer property management services?",
+        "answer": "Placeholder answer for the property management question."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are here to help you.",
+    "info": {
+      "title": "Contact Information",
+      "location_title": "Location",
+      "contact_title": "Phone",
+      "email_title": "Email",
+      "hours_title": "Business Hours",
+      "location": "123 Placeholder Street, City, State 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@ejemplo.com",
+      "hours": "Monday - Friday: 9:00 AM - 6:00 PM",
+      "languages": "English, Spanish"
+    },
+    "form": {
+      "heading": "Send us a message",
+      "name": "Full Name",
+      "name_placeholder": "Enter your full name",
+      "email": "Email Address",
+      "email_placeholder": "Enter your email address",
+      "phone": "Phone Number",
+      "phone_placeholder": "Enter your phone number",
+      "service": "Service",
+      "service_placeholder": "Select a service",
+      "service_info": "General Contact",
+      "service_other": "Other",
+      "message": "Your Message",
+      "message_placeholder": "Enter your message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again."
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "seo_title": "{{name}} - Gallery",
+    "seo_description": "Explore our gallery of work and projects.",
+    "subtitle": "Explore our collection of work and projects.",
+    "categories": {
+      "all": "All",
+      "category1": "Category 1",
+      "category2": "Category 2",
+      "category3": "Category 3"
+    },
+    "no_items": "No items found in this category.",
+    "items": [
+      {
+        "id": 1,
+        "title": "Project 1",
+        "category": "category1",
+        "description": "Description for project 1."
+      },
+      {
+        "id": 2,
+        "title": "Project 2",
+        "category": "category2",
+        "description": "Description for project 2."
+      },
+      {
+        "id": 3,
+        "title": "Project 3",
+        "category": "category3",
+        "description": "Description for project 3."
+      },
+      {
+        "id": 4,
+        "title": "Project 4",
+        "category": "category1",
+        "description": "Description for project 4."
+      },
+      {
+        "id": 5,
+        "title": "Project 5",
+        "category": "category2",
+        "description": "Description for project 5."
+      },
+      {
+        "id": 6,
+        "title": "Project 6",
+        "category": "category3",
+        "description": "Description for project 6."
+      }
+    ]
+  }
+}

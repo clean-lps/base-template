@@ -1,0 +1,288 @@
+{
+  "common": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "about": "Sobre Nosotros",
+    "faq": "Preguntas Frecuentes",
+    "contact": "Contacto",
+    "gallery": "Galería",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "play": "Reproducir",
+    "pause": "Pausar"
+  },
+  "header": {
+    "logo": "Logo Placeholder",
+    "nav": {
+      "home": "Inicio",
+      "services": "Servicios",
+      "about": "Sobre Nosotros",
+      "contact": "Contacto",
+      "faq": "Preguntas Frecuentes",
+      "gallery": "Galería"
+    },
+    "cta": "Contáctanos",
+    "language": {
+      "en": "EN",
+      "es": "ES"
+    }
+  },
+  "footer": {
+    "about": "Descripción placeholder para el negocio. Este es texto de prueba.",
+    "quick_links": {
+      "title": "Enlaces Rápidos",
+      "home": "Inicio",
+      "services": "Servicios",
+      "about": "Sobre Nosotros",
+      "contact": "Contacto",
+      "faq": "Preguntas Frecuentes"
+    },
+    "services": {
+      "title": "Servicios",
+      "service1": "Servicio Genérico 1",
+      "service2": "Servicio Genérico 2",
+      "service3": "Servicio Genérico 3"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio"
+    },
+    "contact": {
+      "title": "Contacto",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@ejemplo.com"
+    },
+    "crescendo": "Impulsado por Crescendo Marketing",
+    "copyright": "© {{year}} Negocio Placeholder. Todos los derechos reservados.",
+    "copyright_rights": "Todos los derechos reservados.",
+    "about_description": "Descripción placeholder para el negocio. Este es texto de prueba.",
+    "marketing_by": "Marketing por"
+  },
+  "testimonials": {
+    "badge": "Testimonios",
+    "title": "Clientes Satisfechos",
+    "subtitle": "Descubre por qué cientos de clientes confían en nuestros servicios cada día."
+  },
+  "floating": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "scroll_top": "Volver arriba"
+  },
+  "home": {
+    "hero": {
+      "title": "Título Placeholder del Hero",
+      "subtitle": "Subtítulo placeholder para la sección hero.",
+      "cta": "Aprender Más",
+      "badge": "Socio Oficial",
+      "greeting": "Bienvenido",
+      "social_proof": {
+        "clients_count": "+500",
+        "clients_text": "clientes satisfechos"
+      },
+      "floating_cards": {
+        "rating": {
+          "label": "Rating",
+          "value": "4.9/5"
+        },
+        "experience": {
+          "label": "Experiencia",
+          "value": "10+ años"
+        },
+        "projects": {
+          "label": "Proyectos",
+          "value": "500+"
+        }
+      }
+    },
+    "services": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Descripción placeholder para la sección de servicios.",
+      "cta": "Ver Todos los Servicios"
+    },
+    "faq": {
+      "title": "Preguntas Frecuentes",
+      "subtitle": "Descripción placeholder para la sección de FAQs.",
+      "cta": "Ver Todas las Preguntas Frecuentes"
+    },
+    "contact": {
+      "title": "Contáctanos",
+      "subtitle": "Descripción placeholder para la sección de contacto.",
+      "cta": "Contáctanos"
+    },
+    "gallery_preview": {
+      "title": "Nuestra Galería",
+      "subtitle": "Explora nuestro trabajo y ve lo que podemos hacer por ti.",
+      "cta": "Ver Galería Completa"
+    }
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Descubre cómo podemos ayudarte a alcanzar tus objetivos.",
+    "cta": "Solicitar Información",
+    "service1": {
+      "title": "Servicio Genérico 1",
+      "description": "Descripción placeholder para el servicio genérico 1."
+    },
+    "service2": {
+      "title": "Servicio Genérico 2",
+      "description": "Descripción placeholder para el servicio genérico 2."
+    },
+    "service3": {
+      "title": "Servicio Genérico 3",
+      "description": "Descripción placeholder para el servicio genérico 3."
+    },
+    "header": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Descripción placeholder para la página de servicios."
+    },
+    "cards": [
+      {
+        "title": "Servicio Genérico 1",
+        "description": "Descripción placeholder para el servicio genérico 1.",
+        "cta": "Solicitar Cotización"
+      },
+      {
+        "title": "Servicio Genérico 2",
+        "description": "Descripción placeholder para el servicio genérico 2.",
+        "cta": "Solicitar Cotización"
+      },
+      {
+        "title": "Servicio Genérico 3",
+        "description": "Descripción placeholder para el servicio genérico 3.",
+        "cta": "Solicitar Cotización"
+      }
+    ]
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "seo_title": "{{name}} - Sobre Nosotros",
+    "seo_description": "Conoce nuestra misión, visión y valores.",
+    "description": "Descripción placeholder sobre el negocio. Este es texto de prueba que debe ser reemplazado con información real de information.md.",
+    "mission": {
+      "title": "Nuestra Misión",
+      "text": "Declaración de misión placeholder. Este es texto de prueba que debe ser reemplazado con información real sobre qué impulsa nuestro negocio."
+    },
+    "vision": {
+      "title": "Nuestra Visión",
+      "text": "Declaración de visión placeholder. Este es texto de prueba que debe ser reemplazado con información real sobre nuestras metas futuras."
+    },
+    "values": {
+      "title": "Nuestros Valores",
+      "items": [
+        { "name": "Calidad", "description": "Entregamos excelencia en todo lo que hacemos." },
+        { "name": "Integridad", "description": "La honestidad y transparencia guían nuestras acciones." },
+        { "name": "Enfoque al Cliente", "description": "Su satisfacción es nuestra prioridad principal." }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Descripción placeholder para la página de FAQs.",
+    "items": [
+      {
+        "question": "¿Cuál es el proceso para comprar una propiedad?",
+        "answer": "Respuesta placeholder para la pregunta del proceso de compra."
+      },
+      {
+        "question": "¿Cuánto tiempo toma vender una propiedad?",
+        "answer": "Respuesta placeholder para la pregunta del cronograma de venta."
+      },
+      {
+        "question": "¿Cuáles son sus honorarios para asesoría de inversión?",
+        "answer": "Respuesta placeholder para la pregunta de honorarios."
+      },
+      {
+        "question": "¿Ofrecen servicios de administración de propiedades?",
+        "answer": "Respuesta placeholder para la pregunta de administración de propiedades."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Estamos aquí para ayudarte.",
+    "info": {
+      "title": "Información de Contacto",
+      "location_title": "Ubicación",
+      "contact_title": "Teléfono",
+      "email_title": "Correo Electrónico",
+      "hours_title": "Horario de Atención",
+      "location": "123 Calle Placeholder, Ciudad, Estado 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@ejemplo.com",
+      "hours": "Lunes - Viernes: 9:00 AM - 6:00 PM",
+      "languages": "Inglés, Español"
+    },
+    "form": {
+      "heading": "Envíanos un mensaje",
+      "name": "Nombre Completo",
+      "name_placeholder": "Ingrese su nombre completo",
+      "email": "Correo Electrónico",
+      "email_placeholder": "Ingrese su correo electrónico",
+      "phone": "Teléfono",
+      "phone_placeholder": "Ingrese su número de teléfono",
+      "service": "Servicio",
+      "service_placeholder": "Seleccione un servicio",
+      "service_info": "Contacto General",
+      "service_other": "Otro",
+      "message": "Mensaje",
+      "message_placeholder": "Escriba su mensaje",
+      "submit": "Enviar Mensaje",
+      "sending": "Enviando...",
+      "success": "¡Mensaje enviado exitosamente!",
+      "error": "Error al enviar el mensaje. Por favor intente nuevamente."
+    }
+  },
+  "gallery": {
+    "title": "Galería",
+    "seo_title": "{{name}} - Galería",
+    "seo_description": "Explora nuestra galería de trabajos y proyectos.",
+    "subtitle": "Explora nuestra colección de trabajos y proyectos.",
+    "categories": {
+      "all": "Todos",
+      "category1": "Categoría 1",
+      "category2": "Categoría 2",
+      "category3": "Categoría 3"
+    },
+    "no_items": "No se encontraron elementos en esta categoría.",
+    "items": [
+      {
+        "id": 1,
+        "title": "Proyecto 1",
+        "category": "category1",
+        "description": "Descripción del proyecto 1."
+      },
+      {
+        "id": 2,
+        "title": "Proyecto 2",
+        "category": "category2",
+        "description": "Descripción del proyecto 2."
+      },
+      {
+        "id": 3,
+        "title": "Proyecto 3",
+        "category": "category3",
+        "description": "Descripción del proyecto 3."
+      },
+      {
+        "id": 4,
+        "title": "Proyecto 4",
+        "category": "category1",
+        "description": "Descripción del proyecto 4."
+      },
+      {
+        "id": 5,
+        "title": "Proyecto 5",
+        "category": "category2",
+        "description": "Descripción del proyecto 5."
+      },
+      {
+        "id": 6,
+        "title": "Proyecto 6",
+        "category": "category3",
+        "description": "Descripción del proyecto 6."
+      }
+    ]
+  }
+}

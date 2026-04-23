@@ -3,6 +3,3 @@ dist
 
 # macOS
 .DS_Store
-
-# Ignore specific image
-Spray.jpeg

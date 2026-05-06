@@ -12,7 +12,7 @@
     "pause": "Pause"
   },
   "header": {
-    "logo": "Placeholder Logo",
+    "logo": "{{name}} logo",
     "nav": {
       "home": "Home",
       "services": "Services",
@@ -21,14 +21,21 @@
       "faq": "FAQ",
       "gallery": "Gallery"
     },
-    "cta": "Contact Us",
+    "cta": "Request Information",
     "language": {
       "en": "EN",
       "es": "ES"
     }
   },
+  "template": {
+    "placeholders": {
+      "business_name": "Your Business Name",
+      "tagline": "Service Landing Template",
+      "description": "Editable landing page template for service businesses. Replace the copy, contact data, imagery, and service details before publishing."
+    }
+  },
   "footer": {
-    "about": "Placeholder description for the business. This is mock text.",
+    "about": "This template is structured for service businesses. Replace this paragraph with your positioning, proof, and service area.",
     "quick_links": {
       "title": "Quick Links",
       "home": "Home",
@@ -38,10 +45,10 @@
       "faq": "FAQ"
     },
     "services": {
-      "title": "Services",
-      "service1": "Generic Service 1",
-      "service2": "Generic Service 2",
-      "service3": "Generic Service 3"
+      "title": "Service Sections",
+      "service1": "Primary Service",
+      "service2": "Secondary Service",
+      "service3": "Support Service"
     },
     "legal": {
       "title": "Legal",
@@ -50,172 +57,179 @@
     },
     "contact": {
       "title": "Contact",
-      "phone": "+1 (555) 123-4567",
-      "email": "info@ejemplo.com"
+      "phone": "(000) 000-0000",
+      "email": "hello@example.com"
     },
     "crescendo": "Powered by Crescendo Marketing",
-    "copyright": "© {{year}} Placeholder Business. All rights reserved.",
+    "copyright": "© {{year}} Your Business Name. All rights reserved.",
     "copyright_rights": "All rights reserved.",
-    "about_description": "Placeholder description for the business. This is mock text.",
+    "about_description": "Use the footer to reinforce your offer, service area, and main conversion path.",
     "marketing_by": "Marketing by"
-  },
-  "testimonials": {
-    "badge": "Testimonials",
-    "title": "Satisfied Clients",
-    "subtitle": "Discover why hundreds of clients trust our services every day."
   },
   "floating": {
     "facebook": "Facebook",
     "instagram": "Instagram",
+    "google": "Google Business Profile",
     "whatsapp": "WhatsApp",
     "scroll_top": "Scroll to top"
   },
   "home": {
     "hero": {
-      "title": "Placeholder Hero Title",
-      "subtitle": "Placeholder subtitle for the hero section.",
-      "cta": "Learn More",
-      "badge": "Official Partner",
-      "greeting": "Welcome",
+      "title": "Build a service landing page that is ready to customize",
+      "subtitle": "Swap in your real offer, trust signals, visuals, and contact details without rebuilding the layout, SEO, or bilingual structure.",
+      "cta": "Start with this template",
+      "badge": "Editable template",
+      "greeting": "Service business starter",
       "social_proof": {
-        "clients_count": "+500",
-        "clients_text": "happy clients"
+        "clients_count": "Bilingual",
+        "clients_text": "layout and SEO foundation included"
       },
       "floating_cards": {
         "rating": {
-          "label": "Rating",
-          "value": "4.9/5"
+          "label": "Service blocks",
+          "value": "3 ready"
         },
         "experience": {
-          "label": "Experience",
-          "value": "10+ years"
+          "label": "Languages",
+          "value": "EN + ES"
         },
         "projects": {
-          "label": "Projects",
-          "value": "500+"
+          "label": "SEO basics",
+          "value": "Included"
         }
       }
     },
     "services": {
-      "title": "Our Services",
-      "subtitle": "Placeholder description for services section.",
-      "cta": "View All Services"
+      "title": "Service Sections",
+      "subtitle": "Each service has its own content block so you can explain scope, outcomes, and next steps without extra pages.",
+      "cta": "View service sections"
     },
     "faq": {
       "title": "Frequently Asked Questions",
-      "subtitle": "Placeholder description for FAQ section.",
-      "cta": "See All FAQs"
+      "subtitle": "Answer the questions prospects usually have before they decide to contact you.",
+      "cta": "See all FAQs"
     },
     "contact": {
-      "title": "Get In Touch",
-      "subtitle": "Placeholder description for contact section.",
-      "cta": "Contact Us"
+      "title": "Contact",
+      "subtitle": "Keep one clear conversion point with phone, email, hours, and a short inquiry form.",
+      "cta": "Contact now"
     },
     "gallery_preview": {
-      "title": "Our Gallery",
-      "subtitle": "Explore our work and see what we can do for you.",
-      "cta": "View Full Gallery"
+      "title": "Visual Mockup",
+      "subtitle": "This template ships with a single neutral mock asset so missing photography stays obvious during review.",
+      "cta": "View gallery layout"
     }
   },
   "services": {
-    "title": "Our Services",
-    "subtitle": "Discover how we can help you achieve your goals.",
-    "cta": "Request Information",
+    "title": "Service Sections",
+    "subtitle": "Use these blocks to explain your offer, audience, differentiators, and next step. Replace every title and paragraph with business-specific copy.",
+    "cta": "Request details",
     "service1": {
-      "title": "Generic Service 1",
-      "description": "Placeholder description for generic service 1."
+      "title": "Primary Service",
+      "description": "Describe your flagship service, the result it delivers, who it is for, and why your process is different. Keep the outcome clear and concrete."
     },
     "service2": {
-      "title": "Generic Service 2",
-      "description": "Placeholder description for generic service 2."
+      "title": "Secondary Service",
+      "description": "Use the second section for a complementary offer, a specialized variation, or a high-value service that supports the core of your business."
     },
     "service3": {
-      "title": "Generic Service 3",
-      "description": "Placeholder description for generic service 3."
+      "title": "Support Service",
+      "description": "This section works well for maintenance, follow-up, consultation, or any supporting service that helps convert undecided visitors."
     },
     "header": {
-      "title": "Our Services",
-      "subtitle": "Placeholder description for services page."
+      "title": "Service Sections",
+      "subtitle": "Structured blocks for your real services, each with room for image, copy, and CTA."
     },
     "cards": [
       {
-        "title": "Generic Service 1",
-        "description": "Placeholder description for generic service 1.",
-        "cta": "Request Quote"
+        "title": "Primary Service",
+        "description": "Summarize the main offer and the outcome clients can expect.",
+        "cta": "Request quote"
       },
       {
-        "title": "Generic Service 2",
-        "description": "Placeholder description for generic service 2.",
-        "cta": "Request Quote"
+        "title": "Secondary Service",
+        "description": "Use this card to present a supporting or specialized offer.",
+        "cta": "Request quote"
       },
       {
-        "title": "Generic Service 3",
-        "description": "Placeholder description for generic service 3.",
-        "cta": "Request Quote"
+        "title": "Support Service",
+        "description": "Describe the service that removes objections or extends client value.",
+        "cta": "Request quote"
       }
     ]
   },
   "about": {
-    "title": "About Us",
-    "seo_title": "{{name}} - About Us",
-    "seo_description": "Learn about our mission, vision, and values.",
-    "description": "Placeholder description about the business. This is mock text that should be replaced with real information from information.md.",
+    "title": "About Your Business",
+    "seo_title": "About Your Business",
+    "seo_description": "Explain who you help, how you work, and why clients should trust your process.",
+    "description": "Use this page to explain your positioning, experience, and the context that makes your offer credible.",
     "mission": {
-      "title": "Our Mission",
-      "text": "Placeholder mission statement. This is mock text that should be replaced with real information about what drives our business."
+      "title": "Your Mission",
+      "text": "Replace this paragraph with the problem you solve, the standard you promise, and the type of outcome clients should expect from working with you."
     },
     "vision": {
-      "title": "Our Vision",
-      "text": "Placeholder vision statement. This is mock text that should be replaced with real information about our future goals."
+      "title": "Your Vision",
+      "text": "Use this space to describe the long-term impact you want your business to have on clients, your market, or your local community."
     },
     "values": {
-      "title": "Our Values",
+      "title": "Core Values",
       "items": [
-        { "name": "Quality", "description": "We deliver excellence in everything we do." },
-        { "name": "Integrity", "description": "Honesty and transparency guide our actions." },
-        { "name": "Customer Focus", "description": "Your satisfaction is our top priority." }
+        {
+          "name": "Clarity",
+          "description": "Make your process easy to understand from the first visit."
+        },
+        {
+          "name": "Consistency",
+          "description": "Show that the same level of quality applies across every service."
+        },
+        {
+          "name": "Trust",
+          "description": "Use real proof, precise promises, and honest timelines."
+        }
       ]
     }
   },
   "faq": {
     "title": "Frequently Asked Questions",
-    "subtitle": "Placeholder description for FAQ page.",
+    "subtitle": "Use this section to remove friction before the visitor calls, writes, or books.",
     "items": [
       {
-        "question": "What is the process for buying a property?",
-        "answer": "Placeholder answer for the buying process question."
+        "question": "What should I replace before publishing this template?",
+        "answer": "Update the business name, domain, contact details, service copy, legal pages, images, and any SEO text that still reads like generic template language."
       },
       {
-        "question": "How long does it take to sell a property?",
-        "answer": "Placeholder answer for the selling timeline question."
+        "question": "Can I add or remove service sections?",
+        "answer": "Yes. Update the service list in constants.ts and keep the matching translation keys in both language files so the navigation and form stay in sync."
       },
       {
-        "question": "What are your fees for investment advisory?",
-        "answer": "Placeholder answer for the fees question."
+        "question": "Where do I edit bilingual content?",
+        "answer": "Use en.json and es.json together. Every visible string in the template should exist in both files before the site is published."
       },
       {
-        "question": "Do you offer property management services?",
-        "answer": "Placeholder answer for the property management question."
+        "question": "Do I need real images before launch?",
+        "answer": "Yes. The template ships with a single mock image so missing photography is obvious during review, but real visuals should replace it before launch."
       }
     ]
   },
   "contact": {
-    "title": "Contact Us",
-    "subtitle": "We are here to help you.",
+    "title": "Contact",
+    "subtitle": "Keep this page focused on one clear next step: call, write, or send a short enquiry.",
     "info": {
       "title": "Contact Information",
-      "location_title": "Location",
+      "location_title": "Service Area",
       "contact_title": "Phone",
       "email_title": "Email",
       "hours_title": "Business Hours",
-      "location": "123 Placeholder Street, City, State 12345",
-      "phone": "+1 (555) 123-4567",
-      "email": "info@ejemplo.com",
-      "hours": "Monday - Friday: 9:00 AM - 6:00 PM",
+      "map_placeholder_title": "Map or coverage module",
+      "map_placeholder_text": "Embed your Google Map, service radius, showroom address, or another location proof in this space.",
+      "location": "Replace with your business address or coverage area",
+      "phone": "(000) 000-0000",
+      "email": "hello@example.com",
+      "hours": "Replace with your business hours",
       "languages": "English, Spanish"
     },
     "form": {
-      "heading": "Send us a message",
+      "heading": "Send a Message",
       "name": "Full Name",
       "name_placeholder": "Enter your full name",
       "email": "Email Address",
@@ -224,64 +238,64 @@
       "phone_placeholder": "Enter your phone number",
       "service": "Service",
       "service_placeholder": "Select a service",
-      "service_info": "General Contact",
+      "service_info": "General Enquiry",
       "service_other": "Other",
-      "message": "Your Message",
-      "message_placeholder": "Enter your message",
+      "message": "Message",
+      "message_placeholder": "Tell us what you need help with",
       "submit": "Send Message",
-      "sending": "Sending...",
-      "success": "Message sent successfully!",
-      "error": "Failed to send message. Please try again."
+      "sending": "Opening email draft...",
+      "success": "Your email draft was prepared successfully.",
+      "error": "We could not open your email draft. Please try again."
     }
   },
   "gallery": {
     "title": "Gallery",
-    "seo_title": "{{name}} - Gallery",
-    "seo_description": "Explore our gallery of work and projects.",
-    "subtitle": "Explore our collection of work and projects.",
+    "seo_title": "Gallery",
+    "seo_description": "Use this layout for project photos, team imagery, before-and-after work, or branded visuals.",
+    "subtitle": "Replace this neutral gallery with real project images, team photos, or visual proof.",
     "categories": {
       "all": "All",
-      "category1": "Category 1",
-      "category2": "Category 2",
-      "category3": "Category 3"
+      "category1": "Featured",
+      "category2": "Process",
+      "category3": "Results"
     },
-    "no_items": "No items found in this category.",
+    "no_items": "No items match this category yet.",
     "items": [
       {
         "id": 1,
-        "title": "Project 1",
+        "title": "Featured Slot 1",
         "category": "category1",
-        "description": "Description for project 1."
+        "description": "Use this card for a signature project or hero visual."
       },
       {
         "id": 2,
-        "title": "Project 2",
+        "title": "Process Slot 1",
         "category": "category2",
-        "description": "Description for project 2."
+        "description": "Show how your team works, prepares, or delivers the service."
       },
       {
         "id": 3,
-        "title": "Project 3",
+        "title": "Result Slot 1",
         "category": "category3",
-        "description": "Description for project 3."
+        "description": "Highlight a completed outcome, transformation, or install."
       },
       {
         "id": 4,
-        "title": "Project 4",
+        "title": "Featured Slot 2",
         "category": "category1",
-        "description": "Description for project 4."
+        "description": "Use a second featured card for variety or a secondary offer."
       },
       {
         "id": 5,
-        "title": "Project 5",
+        "title": "Process Slot 2",
         "category": "category2",
-        "description": "Description for project 5."
+        "description": "Add a behind-the-scenes image, equipment detail, or workflow moment."
       },
       {
         "id": 6,
-        "title": "Project 6",
+        "title": "Result Slot 2",
         "category": "category3",
-        "description": "Description for project 6."
+        "description": "Reserve this slot for client-facing proof, before-and-after, or final deliverables."
       }
     ]
   }

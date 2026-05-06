@@ -12,7 +12,7 @@
     "pause": "Pausar"
   },
   "header": {
-    "logo": "Logo Placeholder",
+    "logo": "Logo de {{name}}",
     "nav": {
       "home": "Inicio",
       "services": "Servicios",
@@ -21,14 +21,21 @@
       "faq": "Preguntas Frecuentes",
       "gallery": "Galería"
     },
-    "cta": "Contáctanos",
+    "cta": "Solicitar Información",
     "language": {
       "en": "EN",
       "es": "ES"
     }
   },
+  "template": {
+    "placeholders": {
+      "business_name": "Nombre del Negocio",
+      "tagline": "Plantilla para Landing de Servicios",
+      "description": "Plantilla editable para negocios de servicios. Reemplaza el copy, los datos de contacto, las imágenes y los detalles de servicio antes de publicar."
+    }
+  },
   "footer": {
-    "about": "Descripción placeholder para el negocio. Este es texto de prueba.",
+    "about": "Esta plantilla está pensada para negocios de servicios. Reemplaza este párrafo con tu posicionamiento, pruebas y zona de cobertura.",
     "quick_links": {
       "title": "Enlaces Rápidos",
       "home": "Inicio",
@@ -38,250 +45,257 @@
       "faq": "Preguntas Frecuentes"
     },
     "services": {
-      "title": "Servicios",
-      "service1": "Servicio Genérico 1",
-      "service2": "Servicio Genérico 2",
-      "service3": "Servicio Genérico 3"
+      "title": "Bloques de Servicio",
+      "service1": "Servicio Principal",
+      "service2": "Servicio Secundario",
+      "service3": "Servicio de Soporte"
     },
     "legal": {
       "title": "Legal",
       "privacy": "Política de Privacidad",
-      "terms": "Términos de Servicio"
+      "terms": "Términos del Servicio"
     },
     "contact": {
       "title": "Contacto",
-      "phone": "+1 (555) 123-4567",
-      "email": "info@ejemplo.com"
+      "phone": "(000) 000-0000",
+      "email": "hello@example.com"
     },
     "crescendo": "Impulsado por Crescendo Marketing",
-    "copyright": "© {{year}} Negocio Placeholder. Todos los derechos reservados.",
+    "copyright": "© {{year}} Nombre del Negocio. Todos los derechos reservados.",
     "copyright_rights": "Todos los derechos reservados.",
-    "about_description": "Descripción placeholder para el negocio. Este es texto de prueba.",
+    "about_description": "Usa el footer para reforzar tu oferta, tu zona de servicio y la conversión principal.",
     "marketing_by": "Marketing por"
-  },
-  "testimonials": {
-    "badge": "Testimonios",
-    "title": "Clientes Satisfechos",
-    "subtitle": "Descubre por qué cientos de clientes confían en nuestros servicios cada día."
   },
   "floating": {
     "facebook": "Facebook",
     "instagram": "Instagram",
+    "google": "Perfil de Google Business",
     "whatsapp": "WhatsApp",
     "scroll_top": "Volver arriba"
   },
   "home": {
     "hero": {
-      "title": "Título Placeholder del Hero",
-      "subtitle": "Subtítulo placeholder para la sección hero.",
-      "cta": "Aprender Más",
-      "badge": "Socio Oficial",
-      "greeting": "Bienvenido",
+      "title": "Construye una landing de servicios lista para personalizar",
+      "subtitle": "Sustituye tu oferta real, pruebas, imágenes y datos de contacto sin rehacer la estructura, el SEO ni la base bilingüe.",
+      "cta": "Empezar con esta plantilla",
+      "badge": "Plantilla editable",
+      "greeting": "Starter para negocio de servicios",
       "social_proof": {
-        "clients_count": "+500",
-        "clients_text": "clientes satisfechos"
+        "clients_count": "Bilingüe",
+        "clients_text": "con base visual y SEO incluidos"
       },
       "floating_cards": {
         "rating": {
-          "label": "Rating",
-          "value": "4.9/5"
+          "label": "Bloques de servicio",
+          "value": "3 listos"
         },
         "experience": {
-          "label": "Experiencia",
-          "value": "10+ años"
+          "label": "Idiomas",
+          "value": "EN + ES"
         },
         "projects": {
-          "label": "Proyectos",
-          "value": "500+"
+          "label": "SEO base",
+          "value": "Incluido"
         }
       }
     },
     "services": {
-      "title": "Nuestros Servicios",
-      "subtitle": "Descripción placeholder para la sección de servicios.",
-      "cta": "Ver Todos los Servicios"
+      "title": "Bloques de Servicio",
+      "subtitle": "Cada servicio tiene su propio bloque de contenido para explicar alcance, resultado y siguiente paso sin crear páginas extra.",
+      "cta": "Ver bloques de servicio"
     },
     "faq": {
       "title": "Preguntas Frecuentes",
-      "subtitle": "Descripción placeholder para la sección de FAQs.",
-      "cta": "Ver Todas las Preguntas Frecuentes"
+      "subtitle": "Responde aquí las preguntas que suelen aparecer antes de que un prospecto te contacte.",
+      "cta": "Ver todas las preguntas"
     },
     "contact": {
-      "title": "Contáctanos",
-      "subtitle": "Descripción placeholder para la sección de contacto.",
-      "cta": "Contáctanos"
+      "title": "Contacto",
+      "subtitle": "Mantén un único punto de conversión con teléfono, correo, horario y un formulario breve.",
+      "cta": "Contactar ahora"
     },
     "gallery_preview": {
-      "title": "Nuestra Galería",
-      "subtitle": "Explora nuestro trabajo y ve lo que podemos hacer por ti.",
-      "cta": "Ver Galería Completa"
+      "title": "Mockup Visual",
+      "subtitle": "La plantilla usa un solo asset mock neutro para que la ausencia de fotos reales sea evidente durante revisión.",
+      "cta": "Ver layout de galería"
     }
   },
   "services": {
-    "title": "Nuestros Servicios",
-    "subtitle": "Descubre cómo podemos ayudarte a alcanzar tus objetivos.",
-    "cta": "Solicitar Información",
+    "title": "Bloques de Servicio",
+    "subtitle": "Usa estos bloques para explicar tu oferta, audiencia, diferenciales y siguiente paso. Reemplaza cada título y párrafo con copy real del negocio.",
+    "cta": "Solicitar detalles",
     "service1": {
-      "title": "Servicio Genérico 1",
-      "description": "Descripción placeholder para el servicio genérico 1."
+      "title": "Servicio Principal",
+      "description": "Describe aquí el servicio estrella, el resultado que entrega, para quién es y qué hace diferente a tu proceso. Mantén el beneficio claro y concreto."
     },
     "service2": {
-      "title": "Servicio Genérico 2",
-      "description": "Descripción placeholder para el servicio genérico 2."
+      "title": "Servicio Secundario",
+      "description": "Utiliza este segundo bloque para una oferta complementaria, una variación especializada o un servicio de alto valor que apoye el núcleo de tu negocio."
     },
     "service3": {
-      "title": "Servicio Genérico 3",
-      "description": "Descripción placeholder para el servicio genérico 3."
+      "title": "Servicio de Soporte",
+      "description": "Este bloque funciona bien para mantenimiento, seguimiento, consultoría o cualquier servicio de apoyo que ayude a convertir visitantes indecisos."
     },
     "header": {
-      "title": "Nuestros Servicios",
-      "subtitle": "Descripción placeholder para la página de servicios."
+      "title": "Bloques de Servicio",
+      "subtitle": "Bloques estructurados para tus servicios reales, con espacio para imagen, copy y CTA."
     },
     "cards": [
       {
-        "title": "Servicio Genérico 1",
-        "description": "Descripción placeholder para el servicio genérico 1.",
-        "cta": "Solicitar Cotización"
+        "title": "Servicio Principal",
+        "description": "Resume aquí la oferta principal y el resultado que puede esperar el cliente.",
+        "cta": "Solicitar cotización"
       },
       {
-        "title": "Servicio Genérico 2",
-        "description": "Descripción placeholder para el servicio genérico 2.",
-        "cta": "Solicitar Cotización"
+        "title": "Servicio Secundario",
+        "description": "Usa esta tarjeta para presentar una oferta especializada o de apoyo.",
+        "cta": "Solicitar cotización"
       },
       {
-        "title": "Servicio Genérico 3",
-        "description": "Descripción placeholder para el servicio genérico 3.",
-        "cta": "Solicitar Cotización"
+        "title": "Servicio de Soporte",
+        "description": "Describe el servicio que elimina objeciones o extiende el valor del cliente.",
+        "cta": "Solicitar cotización"
       }
     ]
   },
   "about": {
-    "title": "Sobre Nosotros",
-    "seo_title": "{{name}} - Sobre Nosotros",
-    "seo_description": "Conoce nuestra misión, visión y valores.",
-    "description": "Descripción placeholder sobre el negocio. Este es texto de prueba que debe ser reemplazado con información real de information.md.",
+    "title": "Sobre Tu Negocio",
+    "seo_title": "Sobre Tu Negocio",
+    "seo_description": "Explica a quién ayudas, cómo trabajas y por qué tu proceso merece confianza.",
+    "description": "Usa esta página para explicar tu posicionamiento, experiencia y el contexto que vuelve creíble tu oferta.",
     "mission": {
-      "title": "Nuestra Misión",
-      "text": "Declaración de misión placeholder. Este es texto de prueba que debe ser reemplazado con información real sobre qué impulsa nuestro negocio."
+      "title": "Tu Misión",
+      "text": "Reemplaza este párrafo con el problema que resuelves, el estándar que prometes y el tipo de resultado que debe esperar un cliente al trabajar contigo."
     },
     "vision": {
-      "title": "Nuestra Visión",
-      "text": "Declaración de visión placeholder. Este es texto de prueba que debe ser reemplazado con información real sobre nuestras metas futuras."
+      "title": "Tu Visión",
+      "text": "Utiliza este espacio para describir el impacto a largo plazo que quieres generar en tus clientes, tu mercado o tu comunidad local."
     },
     "values": {
-      "title": "Nuestros Valores",
+      "title": "Valores Clave",
       "items": [
-        { "name": "Calidad", "description": "Entregamos excelencia en todo lo que hacemos." },
-        { "name": "Integridad", "description": "La honestidad y transparencia guían nuestras acciones." },
-        { "name": "Enfoque al Cliente", "description": "Su satisfacción es nuestra prioridad principal." }
+        {
+          "name": "Claridad",
+          "description": "Haz que tu proceso sea fácil de entender desde la primera visita."
+        },
+        {
+          "name": "Consistencia",
+          "description": "Demuestra que el mismo nivel de calidad aplica en cada servicio."
+        },
+        {
+          "name": "Confianza",
+          "description": "Apóyate en pruebas reales, promesas precisas y tiempos honestos."
+        }
       ]
     }
   },
   "faq": {
     "title": "Preguntas Frecuentes",
-    "subtitle": "Descripción placeholder para la página de FAQs.",
+    "subtitle": "Usa esta sección para reducir fricción antes de que el visitante llame, escriba o reserve.",
     "items": [
       {
-        "question": "¿Cuál es el proceso para comprar una propiedad?",
-        "answer": "Respuesta placeholder para la pregunta del proceso de compra."
+        "question": "¿Qué debo reemplazar antes de publicar esta plantilla?",
+        "answer": "Actualiza el nombre del negocio, el dominio, los datos de contacto, el copy de servicios, las páginas legales, las imágenes y cualquier texto SEO que todavía suene genérico."
       },
       {
-        "question": "¿Cuánto tiempo toma vender una propiedad?",
-        "answer": "Respuesta placeholder para la pregunta del cronograma de venta."
+        "question": "¿Puedo agregar o quitar bloques de servicio?",
+        "answer": "Sí. Actualiza la lista de servicios en constants.ts y mantén las claves de traducción equivalentes en ambos idiomas para que navegación y formulario sigan sincronizados."
       },
       {
-        "question": "¿Cuáles son sus honorarios para asesoría de inversión?",
-        "answer": "Respuesta placeholder para la pregunta de honorarios."
+        "question": "¿Dónde edito el contenido bilingüe?",
+        "answer": "Trabaja en en.json y es.json al mismo tiempo. Todo texto visible de la plantilla debe existir en ambos archivos antes de publicar."
       },
       {
-        "question": "¿Ofrecen servicios de administración de propiedades?",
-        "answer": "Respuesta placeholder para la pregunta de administración de propiedades."
+        "question": "¿Necesito imágenes reales antes del lanzamiento?",
+        "answer": "Sí. La plantilla incluye una sola imagen mock para que la ausencia de fotografía real sea evidente durante revisión, pero debe reemplazarse antes del lanzamiento."
       }
     ]
   },
   "contact": {
-    "title": "Contáctanos",
-    "subtitle": "Estamos aquí para ayudarte.",
+    "title": "Contacto",
+    "subtitle": "Mantén esta página enfocada en un único siguiente paso: llamar, escribir o enviar una consulta breve.",
     "info": {
       "title": "Información de Contacto",
-      "location_title": "Ubicación",
+      "location_title": "Zona de Servicio",
       "contact_title": "Teléfono",
       "email_title": "Correo Electrónico",
       "hours_title": "Horario de Atención",
-      "location": "123 Calle Placeholder, Ciudad, Estado 12345",
-      "phone": "+1 (555) 123-4567",
-      "email": "info@ejemplo.com",
-      "hours": "Lunes - Viernes: 9:00 AM - 6:00 PM",
+      "map_placeholder_title": "Módulo de mapa o cobertura",
+      "map_placeholder_text": "Inserta aquí tu Google Map, radio de servicio, dirección del showroom u otra prueba de ubicación.",
+      "location": "Reemplaza con tu dirección comercial o cobertura",
+      "phone": "(000) 000-0000",
+      "email": "hello@example.com",
+      "hours": "Reemplaza con tu horario de atención",
       "languages": "Inglés, Español"
     },
     "form": {
       "heading": "Envíanos un mensaje",
       "name": "Nombre Completo",
-      "name_placeholder": "Ingrese su nombre completo",
+      "name_placeholder": "Ingresa tu nombre completo",
       "email": "Correo Electrónico",
-      "email_placeholder": "Ingrese su correo electrónico",
+      "email_placeholder": "Ingresa tu correo electrónico",
       "phone": "Teléfono",
-      "phone_placeholder": "Ingrese su número de teléfono",
+      "phone_placeholder": "Ingresa tu número de teléfono",
       "service": "Servicio",
-      "service_placeholder": "Seleccione un servicio",
-      "service_info": "Contacto General",
+      "service_placeholder": "Selecciona un servicio",
+      "service_info": "Consulta General",
       "service_other": "Otro",
       "message": "Mensaje",
-      "message_placeholder": "Escriba su mensaje",
+      "message_placeholder": "Cuéntanos qué necesitas",
       "submit": "Enviar Mensaje",
-      "sending": "Enviando...",
-      "success": "¡Mensaje enviado exitosamente!",
-      "error": "Error al enviar el mensaje. Por favor intente nuevamente."
+      "sending": "Abriendo borrador de correo...",
+      "success": "El borrador de correo se preparó correctamente.",
+      "error": "No se pudo abrir el borrador de correo. Intenta nuevamente."
     }
   },
   "gallery": {
     "title": "Galería",
-    "seo_title": "{{name}} - Galería",
-    "seo_description": "Explora nuestra galería de trabajos y proyectos.",
-    "subtitle": "Explora nuestra colección de trabajos y proyectos.",
+    "seo_title": "Galería",
+    "seo_description": "Usa este layout para fotos de proyectos, equipo, antes y después o visuales de marca.",
+    "subtitle": "Reemplaza esta galería neutra con imágenes reales de proyectos, equipo o pruebas visuales.",
     "categories": {
       "all": "Todos",
-      "category1": "Categoría 1",
-      "category2": "Categoría 2",
-      "category3": "Categoría 3"
+      "category1": "Destacados",
+      "category2": "Proceso",
+      "category3": "Resultados"
     },
-    "no_items": "No se encontraron elementos en esta categoría.",
+    "no_items": "Aún no hay elementos para esta categoría.",
     "items": [
       {
         "id": 1,
-        "title": "Proyecto 1",
+        "title": "Espacio Destacado 1",
         "category": "category1",
-        "description": "Descripción del proyecto 1."
+        "description": "Usa esta tarjeta para un proyecto insignia o una imagen hero."
       },
       {
         "id": 2,
-        "title": "Proyecto 2",
+        "title": "Espacio Proceso 1",
         "category": "category2",
-        "description": "Descripción del proyecto 2."
+        "description": "Muestra aquí cómo trabaja tu equipo, cómo prepara o cómo entrega el servicio."
       },
       {
         "id": 3,
-        "title": "Proyecto 3",
+        "title": "Espacio Resultado 1",
         "category": "category3",
-        "description": "Descripción del proyecto 3."
+        "description": "Destaca un resultado final, transformación o trabajo terminado."
       },
       {
         "id": 4,
-        "title": "Proyecto 4",
+        "title": "Espacio Destacado 2",
         "category": "category1",
-        "description": "Descripción del proyecto 4."
+        "description": "Usa una segunda tarjeta destacada para variedad o para una oferta secundaria."
       },
       {
         "id": 5,
-        "title": "Proyecto 5",
+        "title": "Espacio Proceso 2",
         "category": "category2",
-        "description": "Descripción del proyecto 5."
+        "description": "Agrega un detrás de escena, detalle de equipo o momento del flujo de trabajo."
       },
       {
         "id": 6,
-        "title": "Proyecto 6",
+        "title": "Espacio Resultado 2",
         "category": "category3",
-        "description": "Descripción del proyecto 6."
+        "description": "Reserva este espacio para prueba visual, antes y después o entregable final."
       }
     ]
   }

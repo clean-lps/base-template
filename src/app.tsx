@@ -1,15 +1,16 @@
-import { HashRouter, Routes, Route } from 'react-router-dom';
-import { HelmetProvider } from 'react-helmet-async';
+import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
 
-import { SocialFab, ScrollToTop } from './components/common';
+import { SocialFab, ScrollToTop } from "./components/common";
 import {
   HomePage,
-  ServicesPage,
+  ServiceDetailPage,
   AboutPage,
   ContactPage,
   FAQPage,
   GalleryPage,
-} from './pages';
+} from "./pages";
+import { getPrimaryServicePath } from "./config/constants";
 
 function AppContent() {
   return (
@@ -17,7 +18,11 @@ function AppContent() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/services" element={<ServicesPage />} />
+        <Route
+          path="/services"
+          element={<Navigate to={getPrimaryServicePath()} replace />}
+        />
+        <Route path="/services/:serviceKey" element={<ServiceDetailPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/faq" element={<FAQPage />} />
@@ -31,9 +36,9 @@ function AppContent() {
 function App() {
   return (
     <HelmetProvider>
-      <HashRouter>
+      <BrowserRouter>
         <AppContent />
-      </HashRouter>
+      </BrowserRouter>
     </HelmetProvider>
   );
 }

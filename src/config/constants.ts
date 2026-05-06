@@ -1,31 +1,64 @@
 /**
  * Reusable constants and environmental variables access layer.
- * This is a standard template for landing pages.
+ * This is a reusable template for bilingual service landing pages.
  *
  * CENTRALIZED CONFIGURATION: Edit this file to update business info,
  * contact details, services, and SEO metadata across the entire site.
+ *
+ * ⚠️ CRITICAL: All "TODO" values below MUST be updated before deployment.
+ * Use information.md for reference data.
  */
+
+const TEMPLATE_MOCK_IMAGE = "/assets/images/template-mock.svg";
+const TEMPLATE_PLACEHOLDER_NAME = "Your Business Name";
+const TEMPLATE_PLACEHOLDER_TAGLINE = "Service Landing Template";
+const TEMPLATE_PLACEHOLDER_DESCRIPTION =
+  "Editable landing page template for service businesses. Replace the copy, contact data, imagery, and service details before publishing.";
+const TEMPLATE_PLACEHOLDER_URL = "https://example.com";
+const TEMPLATE_PLACEHOLDER_PHONE = "(000) 000-0000";
+const TEMPLATE_PLACEHOLDER_EMAIL = "hello@example.com";
+const TEMPLATE_PLACEHOLDER_LOCATION =
+  "Replace with your business address or service area";
+const TEMPLATE_PLACEHOLDER_HOURS = "Replace with your business hours";
+
+type TranslateFn = (key: string) => string;
+
+const resolveLocalizedTemplateValue = (
+  value: string,
+  placeholder: string,
+  t: TranslateFn,
+  fallbackKey: string,
+) => (value === placeholder ? t(fallbackKey) : value);
 
 // ============================================
 // BUSINESS INFORMATION
 // ============================================
 export const BUSINESS_INFO = {
-  /** Business name used across the site */
-  NAME: 'Placeholder Business',
-  /** Short tagline displayed in header/footer */
-  TAGLINE: 'Business',
-  /** Full business description for SEO and footer */
-  DESCRIPTION: 'Descripción placeholder para el negocio. Este es texto de prueba.',
-  /** Business logo path */
-  LOGO: '/assets/images/placeholder-logo.jpg',
-  /** Hero image for SEO and meta tags */
-  HERO_IMAGE: '/assets/images/placeholder-hero.jpg',
-  /** Carousel preview image for home page */
-  CAROUSEL_IMAGE: '/assets/images/carousel-preview.jpg',
-  /** Website URL (no trailing slash) */
-  URL: 'https://placeholder.com',
-  /** Copyright year auto-updates */
-  get COPYRIGHT_YEAR() { return new Date().getFullYear(); },
+  /** TODO: Update with actual business name from information.md */
+  NAME: TEMPLATE_PLACEHOLDER_NAME,
+
+  /** TODO: Update with actual tagline */
+  TAGLINE: TEMPLATE_PLACEHOLDER_TAGLINE,
+
+  /** TODO: Update with actual business description from information.md */
+  DESCRIPTION: TEMPLATE_PLACEHOLDER_DESCRIPTION,
+
+  /** TODO: Replace with actual logo - place image in src/assets/images/ */
+  LOGO: TEMPLATE_MOCK_IMAGE,
+
+  /** TODO: Replace with actual hero image - place image in src/assets/images/ */
+  HERO_IMAGE: TEMPLATE_MOCK_IMAGE,
+
+  /** TODO: Replace with actual carousel image - place image in src/assets/images/ */
+  CAROUSEL_IMAGE: TEMPLATE_MOCK_IMAGE,
+
+  /** TODO: Update with production domain (no trailing slash) - affects canonical URLs! */
+  URL: TEMPLATE_PLACEHOLDER_URL,
+
+  /** Copyright year (auto-updates) */
+  get COPYRIGHT_YEAR() {
+    return new Date().getFullYear();
+  },
 } as const;
 
 // ============================================
@@ -34,12 +67,17 @@ export const BUSINESS_INFO = {
 export const SEO_DEFAULTS = {
   /** Default page title template: `{page} | {site}` */
   TITLE_TEMPLATE: (pageTitle: string) => `${pageTitle} | ${BUSINESS_INFO.NAME}`,
-  /** Default meta description */
+
+  /** Default meta description (overridden per page via SEOHead) */
   DESCRIPTION: BUSINESS_INFO.DESCRIPTION,
+
   /** Default OG/Twitter image */
   IMAGE: BUSINESS_INFO.HERO_IMAGE,
-  /** Default keywords */
-  KEYWORDS: 'business, services, professional',
+
+  /** TODO: Update with business-specific keywords */
+  KEYWORDS:
+    "service business template, bilingual landing page template, editable website starter",
+
   /** Author meta tag */
   AUTHOR: BUSINESS_INFO.NAME,
 } as const;
@@ -47,41 +85,118 @@ export const SEO_DEFAULTS = {
 // ============================================
 // CONTACT INFORMATION
 // ============================================
-const phoneRaw = '+1 (555) 123-4567';
-const whatsappRaw = '+1 (555) 123-4567';
+/** TODO: Update with actual phone number (without +1 prefix for WhatsApp) */
+const phoneRaw = TEMPLATE_PLACEHOLDER_PHONE;
+
+/** TODO: Update with actual WhatsApp number (digits only) */
+const whatsappRaw = "";
+
+const phoneLink = phoneRaw.replace(/[^\d+]/g, "");
+const whatsappDigits = whatsappRaw.replace(/[^\d]/g, "");
 
 export const CONTACT_INFO = {
-  // Email
-  EMAIL: 'contact@ejemplo.com',
+  /** TODO: Update with actual business email */
+  EMAIL: TEMPLATE_PLACEHOLDER_EMAIL,
 
   // Phone
   PHONE_DISPLAY: phoneRaw,
-  PHONE_CALL: `tel:${phoneRaw}`,
+  PHONE_CALL: phoneLink ? `tel:${phoneLink}` : "",
 
   // WhatsApp
   WHATSAPP_DISPLAY: whatsappRaw,
-  WHATSAPP_URL: `https://wa.me/${whatsappRaw.replace(/[^\d]/g, '')}`,
+  WHATSAPP_URL: whatsappDigits ? `https://wa.me/${whatsappDigits}` : "",
 
   // Social Media URLs
+  /** TODO: Update with actual social media handles/URLs */
   SOCIAL: {
-    INSTAGRAM: 'https://instagram.com/ejemplo',
-    FACEBOOK: 'https://facebook.com/ejemplo',
-    GOOGLE: 'https://google.com',
+    INSTAGRAM: "",
+    FACEBOOK: "",
+    GOOGLE: "",
   },
 
-  // Physical Location
-  LOCATION: '123 Calle Placeholder, Ciudad, Estado 12345',
+  /** TODO: Update with actual business address */
+  LOCATION: TEMPLATE_PLACEHOLDER_LOCATION,
 
-  // Business Hours
-  HOURS: 'Lunes - Viernes: 9:00 AM - 6:00 PM',
+  /** TODO: Update with actual business hours */
+  HOURS: TEMPLATE_PLACEHOLDER_HOURS,
 
   // Supported Languages
-  LANGUAGES: ['Inglés', 'Español'] as const,
+  LANGUAGES: ["English", "Spanish"] as const,
 
   // Marketing Agency
-  AGENCY_URL: 'https://crescendodigitalmarketingagency.com/en/',
-  AGENCY_NAME: 'CDM Marketing',
+  AGENCY_URL: "https://crescendodigitalmarketingagency.com/en/",
+  AGENCY_NAME: "CDM Marketing",
 } as const;
+
+const normalizedBusinessUrl = BUSINESS_INFO.URL.replace(/\/+$/, "");
+
+const hasTemplatePlaceholders = [
+  BUSINESS_INFO.NAME === TEMPLATE_PLACEHOLDER_NAME,
+  BUSINESS_INFO.TAGLINE === TEMPLATE_PLACEHOLDER_TAGLINE,
+  BUSINESS_INFO.DESCRIPTION === TEMPLATE_PLACEHOLDER_DESCRIPTION,
+  normalizedBusinessUrl === TEMPLATE_PLACEHOLDER_URL,
+  CONTACT_INFO.EMAIL === TEMPLATE_PLACEHOLDER_EMAIL,
+  CONTACT_INFO.PHONE_DISPLAY === TEMPLATE_PLACEHOLDER_PHONE,
+  CONTACT_INFO.LOCATION === TEMPLATE_PLACEHOLDER_LOCATION,
+  CONTACT_INFO.HOURS === TEMPLATE_PLACEHOLDER_HOURS,
+].some(Boolean);
+
+export const TEMPLATE_STATUS = {
+  hasTemplatePlaceholders,
+  shouldIndex: !hasTemplatePlaceholders,
+} as const;
+
+export const getResolvedSiteUrl = () => {
+  if (normalizedBusinessUrl !== TEMPLATE_PLACEHOLDER_URL) {
+    return normalizedBusinessUrl;
+  }
+
+  if (typeof window !== "undefined") {
+    return window.location.origin.replace(/\/+$/, "");
+  }
+
+  return "";
+};
+
+export const getLocalizedBusinessName = (t: TranslateFn) =>
+  resolveLocalizedTemplateValue(
+    BUSINESS_INFO.NAME,
+    TEMPLATE_PLACEHOLDER_NAME,
+    t,
+    "template.placeholders.business_name",
+  );
+
+export const getLocalizedBusinessTagline = (t: TranslateFn) =>
+  resolveLocalizedTemplateValue(
+    BUSINESS_INFO.TAGLINE,
+    TEMPLATE_PLACEHOLDER_TAGLINE,
+    t,
+    "template.placeholders.tagline",
+  );
+
+export const getLocalizedBusinessDescription = (t: TranslateFn) =>
+  resolveLocalizedTemplateValue(
+    BUSINESS_INFO.DESCRIPTION,
+    TEMPLATE_PLACEHOLDER_DESCRIPTION,
+    t,
+    "template.placeholders.description",
+  );
+
+export const getLocalizedContactLocation = (t: TranslateFn) =>
+  resolveLocalizedTemplateValue(
+    CONTACT_INFO.LOCATION,
+    TEMPLATE_PLACEHOLDER_LOCATION,
+    t,
+    "contact.info.location",
+  );
+
+export const getLocalizedContactHours = (t: TranslateFn) =>
+  resolveLocalizedTemplateValue(
+    CONTACT_INFO.HOURS,
+    TEMPLATE_PLACEHOLDER_HOURS,
+    t,
+    "contact.info.hours",
+  );
 
 // ============================================
 // SERVICES CONFIGURATION
@@ -94,26 +209,26 @@ export interface ServiceConfig {
 }
 
 export const APP_SERVICES: ServiceConfig[] = [
-  { key: 'service1', image: '/assets/images/placeholder-service.jpg' },
-  { key: 'service2', image: '/assets/images/placeholder-service.jpg' },
-  { key: 'service3', image: '/assets/images/placeholder-service.jpg' },
+  { key: "service1", image: TEMPLATE_MOCK_IMAGE },
+  { key: "service2", image: TEMPLATE_MOCK_IMAGE },
+  { key: "service3", image: TEMPLATE_MOCK_IMAGE },
 ] as const;
 
-// ============================================
-// THIRD-PARTY INTEGRATIONS
-// ============================================
-export const REVIEWS_WIDGET_ID = '';
+export const getServicePath = (serviceKey: string) => `/services/${serviceKey}`;
+
+export const getPrimaryServicePath = () =>
+  APP_SERVICES.length > 0 ? getServicePath(APP_SERVICES[0].key) : "/";
 
 // ============================================
 // NAVIGATION CONFIGURATION
 // ============================================
 export const NAV_LINKS = [
-  { key: 'home', path: '/' },
-  { key: 'services', path: '/services' },
-  { key: 'about', path: '/about' },
-  { key: 'gallery', path: '/gallery' },
-  { key: 'faq', path: '/faq' },
-  { key: 'contact', path: '/contact' },
+  { key: "home", path: "/" },
+  { key: "services", path: "/services" },
+  { key: "about", path: "/about" },
+  { key: "gallery", path: "/gallery" },
+  { key: "faq", path: "/faq" },
+  { key: "contact", path: "/contact" },
 ] as const;
 
 // ============================================
@@ -125,26 +240,29 @@ export const NAV_LINKS = [
  * Includes all services + "General Contact" + "Other"
  */
 export const getServiceOptions = (t: (key: string) => string) => [
-  ...APP_SERVICES.map(s => ({ value: s.key, label: t(`services.${s.key}.title`) })),
-  { value: 'info', label: t('contact.form.service_info') },
-  { value: 'other', label: t('contact.form.service_other') },
+  ...APP_SERVICES.map((s) => ({
+    value: s.key,
+    label: t(`services.${s.key}.title`),
+  })),
+  { value: "info", label: t("contact.form.service_info") },
+  { value: "other", label: t("contact.form.service_other") },
 ];
 
 /**
  * Get navigation links with translated labels
  */
 export const getNavLinks = (t: (key: string) => string) =>
-  NAV_LINKS.map(link => ({
+  NAV_LINKS.map((link) => ({
     ...link,
+    path: link.key === "services" ? getPrimaryServicePath() : link.path,
     label: t(`common.${link.key}`),
   }));
 
-/**
- * Get service links for dropdown navigation
- */
 export const getServiceLinks = (t: (key: string) => string) =>
-  APP_SERVICES.map(s => ({
-    key: s.key,
-    label: t(`services.${s.key}.title`),
-    path: `/services#${s.key}`,
+  APP_SERVICES.map((service) => ({
+    key: service.key,
+    label: t(`services.${service.key}.title`),
+    path: getServicePath(service.key),
   }));
+
+export { TEMPLATE_MOCK_IMAGE };

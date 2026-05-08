@@ -8,6 +8,20 @@ const constantsPath = path.join(__dirname, "../src/config/constants.ts");
 const distIndexPath = path.join(distDir, "index.html");
 const dist404Path = path.join(distDir, "404.html");
 
+function getRouteAssetPrefix(routePath) {
+  const segments = routePath.split("/").filter(Boolean);
+
+  return segments.length === 0 ? "./" : "../".repeat(segments.length);
+}
+
+function createRouteIndexContent(indexHtml, routePath) {
+  const assetPrefix = getRouteAssetPrefix(routePath);
+
+  return indexHtml
+    .replace(/(["'])\.\/assets\//g, `$1${assetPrefix}assets/`)
+    .replace(/(["'])\/assets\//g, `$1${assetPrefix}assets/`);
+}
+
 function getServiceKeys(constantsSource) {
   const servicesBlockMatch = constantsSource.match(
     /export const APP_SERVICES:[\s\S]*?=\s*\[(?<body>[\s\S]*?)\]\s+as const;/,
@@ -27,6 +41,7 @@ if (!fs.existsSync(distIndexPath)) {
 }
 
 const constantsSource = fs.readFileSync(constantsPath, "utf8");
+const distIndexHtml = fs.readFileSync(distIndexPath, "utf8");
 const serviceKeys = getServiceKeys(constantsSource);
 const routePaths = [
   "/about",
@@ -39,14 +54,17 @@ const routePaths = [
   ...serviceKeys.map((serviceKey) => `/services/${serviceKey}`),
 ];
 
-fs.copyFileSync(distIndexPath, dist404Path);
+fs.writeFileSync(dist404Path, distIndexHtml);
 
 for (const routePath of routePaths) {
   const routeDir = path.join(distDir, routePath.replace(/^\//, ""));
   const routeIndexPath = path.join(routeDir, "index.html");
 
   fs.mkdirSync(routeDir, { recursive: true });
-  fs.copyFileSync(distIndexPath, routeIndexPath);
+  fs.writeFileSync(
+    routeIndexPath,
+    createRouteIndexContent(distIndexHtml, routePath),
+  );
 }
 
 console.log(

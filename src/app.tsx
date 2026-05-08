@@ -9,6 +9,8 @@ import {
   ContactPage,
   FAQPage,
   GalleryPage,
+  PrivacyPage,
+  TermsPage,
 } from "./pages";
 import { getPrimaryServicePath } from "./config/constants";
 
@@ -27,6 +29,8 @@ function AppContent() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/faq" element={<FAQPage />} />
         <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/privacy" element={<PrivacyPage />} />
+        <Route path="/terms" element={<TermsPage />} />
       </Routes>
       <SocialFab />
     </>

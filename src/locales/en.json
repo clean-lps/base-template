@@ -298,5 +298,57 @@
         "description": "Reserve this slot for client-facing proof, before-and-after, or final deliverables."
       }
     ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "seo_title": "Privacy Policy",
+    "seo_description": "Template privacy policy placeholder. Replace this page with your final data handling terms before launch.",
+    "intro": "This page explains how {{name}} may collect, use, and protect visitor information.",
+    "notice_title": "Template notice:",
+    "notice_text": "Replace this placeholder policy with legal text that matches your real business practices, tools, and jurisdiction before publishing.",
+    "sections": {
+      "collection": {
+        "title": "Information We Collect",
+        "body": "Describe the contact details, enquiry data, analytics events, booking information, or media uploads you collect through your website and business workflows."
+      },
+      "usage": {
+        "title": "How We Use Information",
+        "body": "Explain how that information supports replies, quotations, scheduling, customer service, remarketing, billing, or operational follow-up."
+      },
+      "sharing": {
+        "title": "Third-Party Services",
+        "body": "List any external tools involved in hosting, analytics, CRM, payments, maps, advertising, or form delivery, and explain when data may be shared with them."
+      },
+      "contact": {
+        "title": "Questions About Privacy",
+        "body": "If visitors have questions about your privacy practices, direct them to {{email}} or your preferred compliance contact."
+      }
+    }
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "seo_title": "Terms of Service",
+    "seo_description": "Template terms placeholder. Replace this page with the final service terms that govern enquiries, bookings, and website use.",
+    "intro": "These terms describe the baseline rules for using the {{name}} website and requesting information about its services.",
+    "notice_title": "Template notice:",
+    "notice_text": "Replace this placeholder text with final legal terms that match your real offer, process, service area, payment structure, and jurisdiction before launch.",
+    "sections": {
+      "use": {
+        "title": "Use of This Website",
+        "body": "Explain what visitors can expect from the information published on the site and state that service details, availability, and scope may change as the business is updated."
+      },
+      "estimates": {
+        "title": "Quotes, Bookings, or Enquiries",
+        "body": "Clarify that submitted forms or calls do not create a binding agreement on their own, and explain when work, pricing, deposits, or approvals become official."
+      },
+      "liability": {
+        "title": "Limitations and Responsibility",
+        "body": "Use this section to set reasonable limits around website accuracy, third-party tools, availability, and any business-specific legal boundaries that apply to your services."
+      },
+      "contact": {
+        "title": "Questions About These Terms",
+        "body": "For questions about your business terms, direct visitors to {{email}} or the contact channel you use for formal enquiries."
+      }
+    }
   }
 }

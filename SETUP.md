@@ -68,6 +68,7 @@ Welcome to the base-web template! Follow this checklist before deploying your la
 
 - [ ] Verify routes are clean URLs (not `/#/services`)
 - [ ] Confirm `BrowserRouter` is in `src/app.tsx` (not `HashRouter`)
+- [ ] Keep the generated route entrypoints and `404.html` inside `dist/` when deploying to static hosting
 
 ### 4.2 Sitemap & Robots
 
@@ -114,6 +115,7 @@ pnpm run preview
 - [ ] Build completes without errors
 - [ ] Preview shows all pages correctly
 - [ ] Verify `dist/` folder was created
+- [ ] Confirm `dist/` includes route folders and `404.html` after build
 
 ### 5.3 SEO Verification
 
@@ -128,7 +130,8 @@ pnpm run preview
 ## Phase 6: Deployment
 
 - [ ] Deploy the generated `dist/` folder to your hosting provider
-- [ ] Configure SPA rewrites so refreshes on `/services`, `/about`, `/faq`, `/gallery`, and `/contact` do not 404
+- [ ] Preserve the generated route entrypoint files and `404.html` in the deployed artifact
+- [ ] Configure SPA rewrites if your hosting provider supports them, especially for any routes added beyond the template defaults
 - [ ] Verify the production domain matches `BUSINESS_INFO.URL`
 - [ ] Confirm all public routes load correctly after deployment
 
@@ -177,8 +180,8 @@ pnpm run preview
 ### Routes not working / 404 errors
 
 - [ ] Ensure `BrowserRouter` is in `src/app.tsx`
-- [ ] Configure rewrite rules for your hosting provider so SPA routes resolve to `index.html`
-- [ ] Confirm the deployed folder is `dist/`
+- [ ] Confirm the deployed folder is `dist/` and includes the generated route entrypoint files plus `404.html`
+- [ ] Configure rewrite rules for your hosting provider so SPA routes resolve to `index.html` when you add new routes not covered by the template generator
 
 ### Images not loading
 

@@ -298,5 +298,57 @@
         "description": "Reserva este espacio para prueba visual, antes y después o entregable final."
       }
     ]
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "seo_title": "Política de Privacidad",
+    "seo_description": "Texto placeholder de privacidad para la plantilla. Sustituye esta página por tus términos reales de tratamiento de datos antes del lanzamiento.",
+    "intro": "Esta página explica cómo {{name}} puede recopilar, usar y proteger la información de sus visitantes.",
+    "notice_title": "Aviso de plantilla:",
+    "notice_text": "Reemplaza esta política placeholder por un texto legal que coincida con las prácticas reales de tu negocio, tus herramientas y tu jurisdicción antes de publicar.",
+    "sections": {
+      "collection": {
+        "title": "Información que Recopilamos",
+        "body": "Describe aquí los datos de contacto, formularios, eventos analíticos, información de reservas o archivos que recopilas a través del sitio y de tus procesos comerciales."
+      },
+      "usage": {
+        "title": "Cómo Usamos la Información",
+        "body": "Explica cómo esa información se utiliza para responder consultas, preparar cotizaciones, programar servicios, dar soporte, hacer seguimiento o gestionar operaciones."
+      },
+      "sharing": {
+        "title": "Servicios de Terceros",
+        "body": "Enumera las herramientas externas que intervienen en hosting, analítica, CRM, pagos, mapas, publicidad o formularios y explica cuándo los datos pueden compartirse con ellas."
+      },
+      "contact": {
+        "title": "Dudas sobre Privacidad",
+        "body": "Si un visitante tiene preguntas sobre tus prácticas de privacidad, indícale que puede escribir a {{email}} o al canal que uses para cumplimiento o soporte."
+      }
+    }
+  },
+  "terms": {
+    "title": "Términos del Servicio",
+    "seo_title": "Términos del Servicio",
+    "seo_description": "Texto placeholder de términos para la plantilla. Sustituye esta página por los términos finales que regulan consultas, reservas y uso del sitio.",
+    "intro": "Estos términos describen las reglas base para usar el sitio de {{name}} y solicitar información sobre sus servicios.",
+    "notice_title": "Aviso de plantilla:",
+    "notice_text": "Reemplaza este texto placeholder por términos legales finales que coincidan con tu oferta real, tu proceso, tu zona de servicio, tu esquema de pagos y tu jurisdicción antes del lanzamiento.",
+    "sections": {
+      "use": {
+        "title": "Uso del Sitio Web",
+        "body": "Explica qué puede esperar el visitante del contenido publicado y aclara que los detalles del servicio, disponibilidad y alcance pueden cambiar al actualizar el negocio."
+      },
+      "estimates": {
+        "title": "Cotizaciones, Reservas o Consultas",
+        "body": "Aclara que un formulario enviado o una llamada no crean por sí solos un acuerdo vinculante y explica en qué momento se formalizan precio, depósito, agenda o aprobación."
+      },
+      "liability": {
+        "title": "Límites y Responsabilidad",
+        "body": "Usa esta sección para establecer límites razonables sobre exactitud del sitio, herramientas de terceros, disponibilidad y cualquier restricción legal específica de tu servicio."
+      },
+      "contact": {
+        "title": "Dudas sobre estos Términos",
+        "body": "Para preguntas sobre los términos de tu negocio, dirige al visitante a {{email}} o al canal formal que uses para consultas."
+      }
+    }
   }
 }

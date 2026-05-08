@@ -24,27 +24,27 @@ export default function AboutPage() {
 
         <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-(--color-bg-dark)">
+            <h2 className="text-2xl font-bold text-(--color-bg-dark)">
               {t("about.mission.title")}
-            </h3>
+            </h2>
             <p className="text-(--color-text-muted) leading-relaxed">
               {t("about.mission.text")}
             </p>
           </div>
 
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-(--color-bg-dark)">
+            <h2 className="text-2xl font-bold text-(--color-bg-dark)">
               {t("about.vision.title")}
-            </h3>
+            </h2>
             <p className="text-(--color-text-muted) leading-relaxed">
               {t("about.vision.text")}
             </p>
           </div>
 
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-(--color-bg-dark)">
+            <h2 className="text-2xl font-bold text-(--color-bg-dark)">
               {t("about.values.title")}
-            </h3>
+            </h2>
             <ul className="space-y-3 text-(--color-text-muted)">
               <li className="flex items-start gap-3">
                 <div className="shrink-0 w-5 h-5 rounded-full bg-(--color-primary)/20 flex items-center justify-center text-(--color-primary) text-xs font-bold">

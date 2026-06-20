@@ -46,14 +46,19 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                 className={`template-reveal ${delayClass} flex flex-col ${isImageLeft ? "md:flex-row" : "md:flex-row-reverse"} items-center gap-8 md:gap-12 lg:gap-16`}
               >
                 <div className="w-full md:w-5/12">
-                  <div className="relative overflow-hidden rounded-[2rem] surface-card template-border group">
-                    <img
-                      src={service.image}
-                      alt={t(`services.${service.key}.title`)}
-                      className="w-full h-60 sm:h-68 md:h-76 lg:h-88 object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
-                    />
-                    <div className="absolute inset-0 bg-linear-to-t from-(--color-bg-dark)/24 to-transparent" />
-                  </div>
+                  <Link
+                    to={getServicePath(service.key)}
+                    className="block cursor-pointer"
+                  >
+                    <div className="relative overflow-hidden rounded-[2rem] surface-card template-border group">
+                      <img
+                        src={service.image}
+                        alt={t(`services.${service.key}.title`)}
+                        className="w-full h-60 sm:h-68 md:h-76 lg:h-88 object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                      />
+                      <div className="absolute inset-0 bg-linear-to-t from-(--color-bg-dark)/24 to-transparent" />
+                    </div>
+                  </Link>
                 </div>
 
                 <div className="w-full md:w-5/12">

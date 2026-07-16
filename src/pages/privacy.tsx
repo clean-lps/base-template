@@ -26,13 +26,6 @@ export default function PrivacyPage() {
           </p>
         </header>
 
-        <div className="rounded-2xl border border-(--color-primary)/20 bg-(--color-primary)/5 p-6">
-          <p className="text-(--color-bg-dark) leading-relaxed">
-            <strong>{t("privacy.notice_title")}</strong>{" "}
-            {t("privacy.notice_text")}
-          </p>
-        </div>
-
         <div className="space-y-8">
           <section className="space-y-3">
             <h2 className="text-2xl font-bold text-(--color-bg-dark)">
@@ -58,6 +51,15 @@ export default function PrivacyPage() {
             </h2>
             <p className="text-(--color-text-muted) leading-relaxed">
               {t("privacy.sections.sharing.body")}
+            </p>
+          </section>
+
+          <section className="space-y-3">
+            <h2 className="text-2xl font-bold text-(--color-bg-dark)">
+              {t("privacy.sections.cookies.title")}
+            </h2>
+            <p className="text-(--color-text-muted) leading-relaxed">
+              {t("privacy.sections.cookies.body")}
             </p>
           </section>
 

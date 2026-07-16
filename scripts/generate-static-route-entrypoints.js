@@ -47,7 +47,6 @@ const routePaths = [
   "/about",
   "/contact",
   "/faq",
-  "/gallery",
   "/privacy",
   "/services",
   "/terms",

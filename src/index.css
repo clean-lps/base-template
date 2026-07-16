@@ -35,6 +35,50 @@
     );
   }
 
+  :root[data-color-mode="contrast"] {
+    --color-primary: #ffd24d;
+    --color-primary-rgb: 255 210 77;
+    --color-primary-hover: #ffdf7a;
+    --color-bg-dark: #050505;
+    --color-bg-surface: #121212;
+    --color-bg-light: #1d1d1d;
+    --color-surface: #101010;
+    --color-surface-strong: #262626;
+    --color-text-primary: #ffffff;
+    --color-text-muted: #dddddd;
+    --color-text-inverse: #000000;
+    --color-border-dark: #f0f0f0;
+    --color-border-light: #ffdc6b;
+    --color-overlay: rgba(0, 0, 0, 0.9);
+    --color-status-success: #8cffb2;
+    --color-status-success-soft: #10301b;
+    --color-status-error: #ff9f94;
+    --color-status-error-soft: #311210;
+    --shadow-soft: 0 24px 60px rgba(0, 0, 0, 0.45);
+  }
+
+  :root[data-color-mode="grayscale"] {
+    --color-primary: #4c4c4c;
+    --color-primary-rgb: 76 76 76;
+    --color-primary-hover: #2f2f2f;
+    --color-bg-dark: #1d1d1d;
+    --color-bg-surface: #d8d8d8;
+    --color-bg-light: #ededed;
+    --color-surface: #fafafa;
+    --color-surface-strong: #e1e1e1;
+    --color-text-primary: #202020;
+    --color-text-muted: #575757;
+    --color-text-inverse: #ffffff;
+    --color-border-dark: #474747;
+    --color-border-light: #bababa;
+    --color-overlay: rgba(31, 31, 31, 0.72);
+    --color-status-success: #4f4f4f;
+    --color-status-success-soft: #dedede;
+    --color-status-error: #6c6c6c;
+    --color-status-error-soft: #ececec;
+    --shadow-soft: 0 24px 60px rgba(0, 0, 0, 0.12);
+  }
+
   html {
     scroll-behavior: smooth;
   }
@@ -45,6 +89,22 @@
     background:
       radial-gradient(circle at top, rgba(139, 107, 67, 0.1), transparent 38%),
       linear-gradient(180deg, #fcfaf5 0%, var(--color-bg-light) 100%);
+  }
+
+  :root[data-color-mode="contrast"] body,
+  :root[data-color-mode="grayscale"] body {
+    background:
+      radial-gradient(
+        circle at top,
+        rgb(var(--color-primary-rgb) / 0.12),
+        transparent 38%
+      ),
+      linear-gradient(180deg, var(--color-surface) 0%, var(--color-bg-light) 100%);
+  }
+
+  :root[data-underline-links="true"] a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
   }
 
   h1,
@@ -117,6 +177,13 @@
         rgb(var(--color-primary-rgb) / 0.1),
         transparent 28%
       );
+  }
+
+  :root[data-color-mode="contrast"] .template-primary-glow-hero,
+  :root[data-color-mode="contrast"] .template-primary-glow-service,
+  :root[data-color-mode="grayscale"] .template-primary-glow-hero,
+  :root[data-color-mode="grayscale"] .template-primary-glow-service {
+    opacity: 0.55;
   }
 }
 

@@ -5,7 +5,6 @@
     "about": "About",
     "faq": "FAQ",
     "contact": "Contact",
-    "gallery": "Gallery",
     "previous": "Previous",
     "next": "Next",
     "play": "Play",
@@ -18,8 +17,7 @@
       "services": "Services",
       "about": "About",
       "contact": "Contact",
-      "faq": "FAQ",
-      "gallery": "Gallery"
+      "faq": "FAQ"
     },
     "cta": "Request Information",
     "language": {
@@ -61,10 +59,31 @@
       "email": "hello@example.com"
     },
     "crescendo": "Powered by Crescendo Marketing",
-    "copyright": "© {{year}} Your Business Name. All rights reserved.",
+    "copyright": "(c) {{year}} Your Business Name. All rights reserved.",
     "copyright_rights": "All rights reserved.",
     "about_description": "Use the footer to reinforce your offer, service area, and main conversion path.",
     "marketing_by": "Marketing by"
+  },
+  "cookie_accessibility": {
+    "cookie_badge": "Essential cookies",
+    "cookie_title": "This website uses only necessary cookies",
+    "cookie_description": "We use a minimal cookie to remember essential website preferences such as accessibility settings and cookie acknowledgement. No optional analytics or marketing cookies are enabled by default in this template.",
+    "cookie_accept": "Understood",
+    "cookie_more": "Read the privacy policy",
+    "access_button": "Accessibility settings",
+    "access_badge": "Accessibility",
+    "access_title": "Display settings",
+    "access_description": "Choose an alternative color palette or prepare the website for easier link recognition. These preferences are stored locally in your browser.",
+    "color_mode_title": "Color mode",
+    "color_mode_default_label": "Default palette",
+    "color_mode_default_description": "Use the original brand palette configured for the website.",
+    "color_mode_contrast_label": "High contrast palette",
+    "color_mode_contrast_description": "Increase contrast between backgrounds, text, borders, and interactive elements.",
+    "color_mode_grayscale_label": "Grayscale palette",
+    "color_mode_grayscale_description": "Switch the interface to neutral grayscale tones while preserving structure and hierarchy.",
+    "underline_links_label": "Underline links",
+    "underline_links_description": "Force visible underlines on links to support easier navigation and recognition.",
+    "close": "Close accessibility settings"
   },
   "floating": {
     "facebook": "Facebook",
@@ -113,11 +132,6 @@
       "title": "Contact",
       "subtitle": "Keep one clear conversion point with phone, email, hours, and a short inquiry form.",
       "cta": "Contact now"
-    },
-    "gallery_preview": {
-      "title": "Visual Mockup",
-      "subtitle": "This template ships with a single neutral mock asset so missing photography stays obvious during review.",
-      "cta": "View gallery layout"
     }
   },
   "services": {
@@ -207,7 +221,7 @@
       },
       {
         "question": "Do I need real images before launch?",
-        "answer": "Yes. The template ships with a single mock image so missing photography is obvious during review, but real visuals should replace it before launch."
+        "answer": "Yes. The template uses a neutral blank placeholder so incomplete visual content stays obvious during review, but real brand imagery should replace it before launch."
       }
     ]
   },
@@ -248,106 +262,59 @@
       "error": "We could not open your email draft. Please try again."
     }
   },
-  "gallery": {
-    "title": "Gallery",
-    "seo_title": "Gallery",
-    "seo_description": "Use this layout for project photos, team imagery, before-and-after work, or branded visuals.",
-    "subtitle": "Replace this neutral gallery with real project images, team photos, or visual proof.",
-    "categories": {
-      "all": "All",
-      "category1": "Featured",
-      "category2": "Process",
-      "category3": "Results"
-    },
-    "no_items": "No items match this category yet.",
-    "items": [
-      {
-        "id": 1,
-        "title": "Featured Slot 1",
-        "category": "category1",
-        "description": "Use this card for a signature project or hero visual."
-      },
-      {
-        "id": 2,
-        "title": "Process Slot 1",
-        "category": "category2",
-        "description": "Show how your team works, prepares, or delivers the service."
-      },
-      {
-        "id": 3,
-        "title": "Result Slot 1",
-        "category": "category3",
-        "description": "Highlight a completed outcome, transformation, or install."
-      },
-      {
-        "id": 4,
-        "title": "Featured Slot 2",
-        "category": "category1",
-        "description": "Use a second featured card for variety or a secondary offer."
-      },
-      {
-        "id": 5,
-        "title": "Process Slot 2",
-        "category": "category2",
-        "description": "Add a behind-the-scenes image, equipment detail, or workflow moment."
-      },
-      {
-        "id": 6,
-        "title": "Result Slot 2",
-        "category": "category3",
-        "description": "Reserve this slot for client-facing proof, before-and-after, or final deliverables."
-      }
-    ]
-  },
   "privacy": {
     "title": "Privacy Policy",
     "seo_title": "Privacy Policy",
-    "seo_description": "Template privacy policy placeholder. Replace this page with your final data handling terms before launch.",
-    "intro": "This page explains how {{name}} may collect, use, and protect visitor information.",
-    "notice_title": "Template notice:",
-    "notice_text": "Replace this placeholder policy with legal text that matches your real business practices, tools, and jurisdiction before publishing.",
+    "seo_description": "Generic privacy policy content for a service-business website template.",
+    "intro": "This privacy policy explains how {{name}} may collect, use, store, and protect information shared through this website.",
     "sections": {
       "collection": {
         "title": "Information We Collect",
-        "body": "Describe the contact details, enquiry data, analytics events, booking information, or media uploads you collect through your website and business workflows."
+        "body": "We may collect information that visitors choose to submit, such as names, phone numbers, email addresses, service details, and message content. Basic technical information such as browser data or device type may also be collected automatically when needed for website operation and security."
       },
       "usage": {
         "title": "How We Use Information",
-        "body": "Explain how that information supports replies, quotations, scheduling, customer service, remarketing, billing, or operational follow-up."
+        "body": "Information may be used to respond to enquiries, provide quotes, coordinate services, improve website functionality, maintain security, and follow up on legitimate business requests."
       },
       "sharing": {
         "title": "Third-Party Services",
-        "body": "List any external tools involved in hosting, analytics, CRM, payments, maps, advertising, or form delivery, and explain when data may be shared with them."
+        "body": "Information may be processed by trusted third-party providers that support hosting, email delivery, form handling, security, or other core website operations. Data is shared only when reasonably necessary for those functions."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "This template is designed around necessary cookies only. Those cookies may be used to remember essential website preferences such as accessibility settings or cookie acknowledgement. If optional analytics, advertising, or personalization tools are added later, this policy should be updated before publication."
       },
       "contact": {
-        "title": "Questions About Privacy",
-        "body": "If visitors have questions about your privacy practices, direct them to {{email}} or your preferred compliance contact."
+        "title": "Privacy Questions",
+        "body": "If you have questions about privacy or data handling, please contact us at {{email}}."
       }
     }
   },
   "terms": {
     "title": "Terms of Service",
     "seo_title": "Terms of Service",
-    "seo_description": "Template terms placeholder. Replace this page with the final service terms that govern enquiries, bookings, and website use.",
-    "intro": "These terms describe the baseline rules for using the {{name}} website and requesting information about its services.",
-    "notice_title": "Template notice:",
-    "notice_text": "Replace this placeholder text with final legal terms that match your real offer, process, service area, payment structure, and jurisdiction before launch.",
+    "seo_description": "Generic terms content for a service-business website template.",
+    "intro": "These terms govern the use of the {{name}} website and the submission of enquiries through it.",
     "sections": {
       "use": {
-        "title": "Use of This Website",
-        "body": "Explain what visitors can expect from the information published on the site and state that service details, availability, and scope may change as the business is updated."
+        "title": "Website Use",
+        "body": "The content on this website is provided for general informational purposes and may be updated at any time. Visitors agree to use the website lawfully and not attempt to interfere with its normal operation."
       },
       "estimates": {
-        "title": "Quotes, Bookings, or Enquiries",
-        "body": "Clarify that submitted forms or calls do not create a binding agreement on their own, and explain when work, pricing, deposits, or approvals become official."
+        "title": "Enquiries and Quotes",
+        "body": "Submitting a form, sending an email, or making a call does not by itself create a binding service agreement. Pricing, availability, timelines, and scope should be confirmed directly with the business."
+      },
+      "intellectual_property": {
+        "title": "Content and Intellectual Property",
+        "body": "Unless stated otherwise, the website content, branding, text, and visual assets belong to the business or are used with permission. They may not be copied, reused, or redistributed without authorization."
       },
       "liability": {
         "title": "Limitations and Responsibility",
-        "body": "Use this section to set reasonable limits around website accuracy, third-party tools, availability, and any business-specific legal boundaries that apply to your services."
+        "body": "We aim to keep website information accurate and useful, but we do not guarantee that every page, feature, or third-party integration will always be complete, current, or uninterrupted. Use of the website is at the visitor's own discretion."
       },
       "contact": {
         "title": "Questions About These Terms",
-        "body": "For questions about your business terms, direct visitors to {{email}} or the contact channel you use for formal enquiries."
+        "body": "For questions about these terms, please contact us at {{email}}."
       }
     }
   }

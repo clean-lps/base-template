@@ -9,7 +9,7 @@
  * Use information.md for reference data.
  */
 
-const TEMPLATE_MOCK_IMAGE = "/assets/images/template-mock.svg";
+const TEMPLATE_PLACEHOLDER_IMAGE = "/assets/images/template-mock.svg";
 const TEMPLATE_PLACEHOLDER_NAME = "Your Business Name";
 const TEMPLATE_PLACEHOLDER_TAGLINE = "Service Landing Template";
 const TEMPLATE_PLACEHOLDER_DESCRIPTION =
@@ -44,13 +44,10 @@ export const BUSINESS_INFO = {
   DESCRIPTION: TEMPLATE_PLACEHOLDER_DESCRIPTION,
 
   /** TODO: Replace with actual logo - place image in src/assets/images/ */
-  LOGO: TEMPLATE_MOCK_IMAGE,
+  LOGO: TEMPLATE_PLACEHOLDER_IMAGE,
 
   /** TODO: Replace with actual hero image - place image in src/assets/images/ */
-  HERO_IMAGE: TEMPLATE_MOCK_IMAGE,
-
-  /** TODO: Replace with actual carousel image - place image in src/assets/images/ */
-  CAROUSEL_IMAGE: TEMPLATE_MOCK_IMAGE,
+  HERO_IMAGE: TEMPLATE_PLACEHOLDER_IMAGE,
 
   /** TODO: Update with production domain (no trailing slash) - affects canonical URLs! */
   URL: TEMPLATE_PLACEHOLDER_URL,
@@ -209,9 +206,9 @@ export interface ServiceConfig {
 }
 
 export const APP_SERVICES: ServiceConfig[] = [
-  { key: "service1", image: TEMPLATE_MOCK_IMAGE },
-  { key: "service2", image: TEMPLATE_MOCK_IMAGE },
-  { key: "service3", image: TEMPLATE_MOCK_IMAGE },
+  { key: "service1", image: TEMPLATE_PLACEHOLDER_IMAGE },
+  { key: "service2", image: TEMPLATE_PLACEHOLDER_IMAGE },
+  { key: "service3", image: TEMPLATE_PLACEHOLDER_IMAGE },
 ] as const;
 
 export const getServicePath = (serviceKey: string) => `/services/${serviceKey}`;
@@ -226,7 +223,6 @@ export const NAV_LINKS = [
   { key: "home", path: "/" },
   { key: "services", path: "/services" },
   { key: "about", path: "/about" },
-  { key: "gallery", path: "/gallery" },
   { key: "faq", path: "/faq" },
   { key: "contact", path: "/contact" },
 ] as const;
@@ -265,4 +261,4 @@ export const getServiceLinks = (t: (key: string) => string) =>
     path: getServicePath(service.key),
   }));
 
-export { TEMPLATE_MOCK_IMAGE };
+export { TEMPLATE_PLACEHOLDER_IMAGE };

@@ -3,6 +3,5 @@ export { default as ServiceDetailPage } from "./service-detail";
 export { default as AboutPage } from "./about";
 export { default as ContactPage } from "./contact";
 export { default as FAQPage } from "./faq";
-export { default as GalleryPage } from "./gallery";
 export { default as PrivacyPage } from "./privacy";
 export { default as TermsPage } from "./terms";

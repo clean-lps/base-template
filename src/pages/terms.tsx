@@ -26,13 +26,6 @@ export default function TermsPage() {
           </p>
         </header>
 
-        <div className="rounded-2xl border border-(--color-primary)/20 bg-(--color-primary)/5 p-6">
-          <p className="text-(--color-bg-dark) leading-relaxed">
-            <strong>{t("terms.notice_title")}</strong>{" "}
-            {t("terms.notice_text")}
-          </p>
-        </div>
-
         <div className="space-y-8">
           <section className="space-y-3">
             <h2 className="text-2xl font-bold text-(--color-bg-dark)">
@@ -49,6 +42,15 @@ export default function TermsPage() {
             </h2>
             <p className="text-(--color-text-muted) leading-relaxed">
               {t("terms.sections.estimates.body")}
+            </p>
+          </section>
+
+          <section className="space-y-3">
+            <h2 className="text-2xl font-bold text-(--color-bg-dark)">
+              {t("terms.sections.intellectual_property.title")}
+            </h2>
+            <p className="text-(--color-text-muted) leading-relaxed">
+              {t("terms.sections.intellectual_property.body")}
             </p>
           </section>
 

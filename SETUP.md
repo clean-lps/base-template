@@ -12,7 +12,6 @@ Welcome to the base-web template! Follow this checklist before deploying your la
 - [ ] **BUSINESS_INFO.URL** → Your production domain (e.g., `https://yourbusiness.com`)
 - [ ] **BUSINESS_INFO.LOGO** → Path to your logo image
 - [ ] **BUSINESS_INFO.HERO_IMAGE** → Path to your hero image
-- [ ] **BUSINESS_INFO.CAROUSEL_IMAGE** → Path to carousel/preview image
 
 ### 1.2 Update Contact Information
 
@@ -54,7 +53,6 @@ Welcome to the base-web template! Follow this checklist before deploying your la
 
 - [ ] Place logo at: `src/assets/images/logo.jpg` (replace reference in constants.ts)
 - [ ] Place hero image at: `src/assets/images/hero.jpg`
-- [ ] Place carousel image at: `src/assets/images/carousel.jpg`
 - [ ] Optional: replace each `APP_SERVICES[].image` with service-specific imagery
 - [ ] Optimize all images (compress to <1MB per image)
 

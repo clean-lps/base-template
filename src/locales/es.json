@@ -5,7 +5,6 @@
     "about": "Sobre Nosotros",
     "faq": "Preguntas Frecuentes",
     "contact": "Contacto",
-    "gallery": "Galería",
     "previous": "Anterior",
     "next": "Siguiente",
     "play": "Reproducir",
@@ -18,10 +17,9 @@
       "services": "Servicios",
       "about": "Sobre Nosotros",
       "contact": "Contacto",
-      "faq": "Preguntas Frecuentes",
-      "gallery": "Galería"
+      "faq": "Preguntas Frecuentes"
     },
-    "cta": "Solicitar Información",
+    "cta": "Solicitar Informacion",
     "language": {
       "en": "EN",
       "es": "ES"
@@ -31,13 +29,13 @@
     "placeholders": {
       "business_name": "Nombre del Negocio",
       "tagline": "Plantilla para Landing de Servicios",
-      "description": "Plantilla editable para negocios de servicios. Reemplaza el copy, los datos de contacto, las imágenes y los detalles de servicio antes de publicar."
+      "description": "Plantilla editable para negocios de servicios. Reemplaza el copy, los datos de contacto, las imagenes y los detalles de servicio antes de publicar."
     }
   },
   "footer": {
-    "about": "Esta plantilla está pensada para negocios de servicios. Reemplaza este párrafo con tu posicionamiento, pruebas y zona de cobertura.",
+    "about": "Esta plantilla esta pensada para negocios de servicios. Reemplaza este parrafo con tu posicionamiento, pruebas y zona de cobertura.",
     "quick_links": {
-      "title": "Enlaces Rápidos",
+      "title": "Enlaces Rapidos",
       "home": "Inicio",
       "services": "Servicios",
       "about": "Sobre Nosotros",
@@ -52,8 +50,8 @@
     },
     "legal": {
       "title": "Legal",
-      "privacy": "Política de Privacidad",
-      "terms": "Términos del Servicio"
+      "privacy": "Politica de Privacidad",
+      "terms": "Terminos del Servicio"
     },
     "contact": {
       "title": "Contacto",
@@ -61,10 +59,31 @@
       "email": "hello@example.com"
     },
     "crescendo": "Impulsado por Crescendo Marketing",
-    "copyright": "© {{year}} Nombre del Negocio. Todos los derechos reservados.",
+    "copyright": "(c) {{year}} Nombre del Negocio. Todos los derechos reservados.",
     "copyright_rights": "Todos los derechos reservados.",
-    "about_description": "Usa el footer para reforzar tu oferta, tu zona de servicio y la conversión principal.",
+    "about_description": "Usa el footer para reforzar tu oferta, tu zona de servicio y la conversion principal.",
     "marketing_by": "Marketing por"
+  },
+  "cookie_accessibility": {
+    "cookie_badge": "Cookies necesarias",
+    "cookie_title": "Este sitio usa solo cookies necesarias",
+    "cookie_description": "Usamos una cookie minima para recordar preferencias esenciales del sitio, como ajustes de accesibilidad y la aceptacion del aviso de cookies. Esta plantilla no activa cookies opcionales de analitica o marketing por defecto.",
+    "cookie_accept": "Entendido",
+    "cookie_more": "Leer politica de privacidad",
+    "access_button": "Ajustes de accesibilidad",
+    "access_badge": "Accesibilidad",
+    "access_title": "Ajustes de visualizacion",
+    "access_description": "Elige una paleta alternativa o prepara el sitio para reconocer mejor los enlaces. Estas preferencias se guardan localmente en tu navegador.",
+    "color_mode_title": "Modo de color",
+    "color_mode_default_label": "Paleta original",
+    "color_mode_default_description": "Usa la paleta principal de marca configurada para el sitio.",
+    "color_mode_contrast_label": "Paleta de alto contraste",
+    "color_mode_contrast_description": "Aumenta el contraste entre fondos, textos, bordes y elementos interactivos.",
+    "color_mode_grayscale_label": "Paleta en escala de grises",
+    "color_mode_grayscale_description": "Convierte la interfaz a tonos neutros conservando estructura y jerarquia.",
+    "underline_links_label": "Subrayar enlaces",
+    "underline_links_description": "Fuerza subrayados visibles en los enlaces para facilitar la navegacion y el reconocimiento.",
+    "close": "Cerrar ajustes de accesibilidad"
   },
   "floating": {
     "facebook": "Facebook",
@@ -76,12 +95,12 @@
   "home": {
     "hero": {
       "title": "Construye una landing de servicios lista para personalizar",
-      "subtitle": "Sustituye tu oferta real, pruebas, imágenes y datos de contacto sin rehacer la estructura, el SEO ni la base bilingüe.",
+      "subtitle": "Sustituye tu oferta real, pruebas, imagenes y datos de contacto sin rehacer la estructura, el SEO ni la base bilingue.",
       "cta": "Empezar con esta plantilla",
       "badge": "Plantilla editable",
       "greeting": "Starter para negocio de servicios",
       "social_proof": {
-        "clients_count": "Bilingüe",
+        "clients_count": "Bilingue",
         "clients_text": "con base visual y SEO incluidos"
       },
       "floating_cards": {
@@ -101,40 +120,35 @@
     },
     "services": {
       "title": "Bloques de Servicio",
-      "subtitle": "Cada servicio tiene su propio bloque de contenido para explicar alcance, resultado y siguiente paso sin crear páginas extra.",
+      "subtitle": "Cada servicio tiene su propio bloque de contenido para explicar alcance, resultado y siguiente paso sin crear paginas extra.",
       "cta": "Ver bloques de servicio"
     },
     "faq": {
       "title": "Preguntas Frecuentes",
-      "subtitle": "Responde aquí las preguntas que suelen aparecer antes de que un prospecto te contacte.",
+      "subtitle": "Responde aqui las preguntas que suelen aparecer antes de que un prospecto te contacte.",
       "cta": "Ver todas las preguntas"
     },
     "contact": {
       "title": "Contacto",
-      "subtitle": "Mantén un único punto de conversión con teléfono, correo, horario y un formulario breve.",
+      "subtitle": "Manten un unico punto de conversion con telefono, correo, horario y un formulario breve.",
       "cta": "Contactar ahora"
-    },
-    "gallery_preview": {
-      "title": "Mockup Visual",
-      "subtitle": "La plantilla usa un solo asset mock neutro para que la ausencia de fotos reales sea evidente durante revisión.",
-      "cta": "Ver layout de galería"
     }
   },
   "services": {
     "title": "Bloques de Servicio",
-    "subtitle": "Usa estos bloques para explicar tu oferta, audiencia, diferenciales y siguiente paso. Reemplaza cada título y párrafo con copy real del negocio.",
+    "subtitle": "Usa estos bloques para explicar tu oferta, audiencia, diferenciales y siguiente paso. Reemplaza cada titulo y parrafo con copy real del negocio.",
     "cta": "Ver detalles",
     "service1": {
       "title": "Servicio Principal",
-      "description": "Describe aquí el servicio estrella, el resultado que entrega, para quién es y qué hace diferente a tu proceso. Mantén el beneficio claro y concreto."
+      "description": "Describe aqui el servicio estrella, el resultado que entrega, para quien es y que hace diferente a tu proceso. Manten el beneficio claro y concreto."
     },
     "service2": {
       "title": "Servicio Secundario",
-      "description": "Utiliza este segundo bloque para una oferta complementaria, una variación especializada o un servicio de alto valor que apoye el núcleo de tu negocio."
+      "description": "Utiliza este segundo bloque para una oferta complementaria, una variacion especializada o un servicio de alto valor que apoye el nucleo de tu negocio."
     },
     "service3": {
       "title": "Servicio de Soporte",
-      "description": "Este bloque funciona bien para mantenimiento, seguimiento, consultoría o cualquier servicio de apoyo que ayude a convertir visitantes indecisos."
+      "description": "Este bloque funciona bien para mantenimiento, seguimiento, consultoria o cualquier servicio de apoyo que ayude a convertir visitantes indecisos."
     },
     "header": {
       "title": "Bloques de Servicio",
@@ -143,32 +157,32 @@
     "cards": [
       {
         "title": "Servicio Principal",
-        "description": "Resume aquí la oferta principal y el resultado que puede esperar el cliente.",
-        "cta": "Solicitar cotización"
+        "description": "Resume aqui la oferta principal y el resultado que puede esperar el cliente.",
+        "cta": "Solicitar cotizacion"
       },
       {
         "title": "Servicio Secundario",
         "description": "Usa esta tarjeta para presentar una oferta especializada o de apoyo.",
-        "cta": "Solicitar cotización"
+        "cta": "Solicitar cotizacion"
       },
       {
         "title": "Servicio de Soporte",
         "description": "Describe el servicio que elimina objeciones o extiende el valor del cliente.",
-        "cta": "Solicitar cotización"
+        "cta": "Solicitar cotizacion"
       }
     ]
   },
   "about": {
     "title": "Sobre Tu Negocio",
     "seo_title": "Sobre Tu Negocio",
-    "seo_description": "Explica a quién ayudas, cómo trabajas y por qué tu proceso merece confianza.",
-    "description": "Usa esta página para explicar tu posicionamiento, experiencia y el contexto que vuelve creíble tu oferta.",
+    "seo_description": "Explica a quien ayudas, como trabajas y por que tu proceso merece confianza.",
+    "description": "Usa esta pagina para explicar tu posicionamiento, experiencia y el contexto que vuelve creible tu oferta.",
     "mission": {
-      "title": "Tu Misión",
-      "text": "Reemplaza este párrafo con el problema que resuelves, el estándar que prometes y el tipo de resultado que debe esperar un cliente al trabajar contigo."
+      "title": "Tu Mision",
+      "text": "Reemplaza este parrafo con el problema que resuelves, el estandar que prometes y el tipo de resultado que debe esperar un cliente al trabajar contigo."
     },
     "vision": {
-      "title": "Tu Visión",
+      "title": "Tu Vision",
       "text": "Utiliza este espacio para describir el impacto a largo plazo que quieres generar en tus clientes, tu mercado o tu comunidad local."
     },
     "values": {
@@ -176,7 +190,7 @@
       "items": [
         {
           "name": "Claridad",
-          "description": "Haz que tu proceso sea fácil de entender desde la primera visita."
+          "description": "Haz que tu proceso sea facil de entender desde la primera visita."
         },
         {
           "name": "Consistencia",
@@ -184,170 +198,123 @@
         },
         {
           "name": "Confianza",
-          "description": "Apóyate en pruebas reales, promesas precisas y tiempos honestos."
+          "description": "Apoyate en pruebas reales, promesas precisas y tiempos honestos."
         }
       ]
     }
   },
   "faq": {
     "title": "Preguntas Frecuentes",
-    "subtitle": "Usa esta sección para reducir fricción antes de que el visitante llame, escriba o reserve.",
+    "subtitle": "Usa esta seccion para reducir friccion antes de que el visitante llame, escriba o reserve.",
     "items": [
       {
-        "question": "¿Qué debo reemplazar antes de publicar esta plantilla?",
-        "answer": "Actualiza el nombre del negocio, el dominio, los datos de contacto, el copy de servicios, las páginas legales, las imágenes y cualquier texto SEO que todavía suene genérico."
+        "question": "Que debo reemplazar antes de publicar esta plantilla?",
+        "answer": "Actualiza el nombre del negocio, el dominio, los datos de contacto, el copy de servicios, las paginas legales, las imagenes y cualquier texto SEO que todavia suene generico."
       },
       {
-        "question": "¿Puedo agregar o quitar bloques de servicio?",
-        "answer": "Sí. Actualiza la lista de servicios en constants.ts y mantén las claves de traducción equivalentes en ambos idiomas para que navegación y formulario sigan sincronizados."
+        "question": "Puedo agregar o quitar bloques de servicio?",
+        "answer": "Si. Actualiza la lista de servicios en constants.ts y manten las claves de traduccion equivalentes en ambos idiomas para que navegacion y formulario sigan sincronizados."
       },
       {
-        "question": "¿Dónde edito el contenido bilingüe?",
+        "question": "Donde edito el contenido bilingue?",
         "answer": "Trabaja en en.json y es.json al mismo tiempo. Todo texto visible de la plantilla debe existir en ambos archivos antes de publicar."
       },
       {
-        "question": "¿Necesito imágenes reales antes del lanzamiento?",
-        "answer": "Sí. La plantilla incluye una sola imagen mock para que la ausencia de fotografía real sea evidente durante revisión, pero debe reemplazarse antes del lanzamiento."
+        "question": "Necesito imagenes reales antes del lanzamiento?",
+        "answer": "Si. La plantilla usa un placeholder neutro y en blanco para que la falta de contenido visual real siga siendo evidente durante revision, pero debe reemplazarse antes del lanzamiento."
       }
     ]
   },
   "contact": {
     "title": "Contacto",
-    "subtitle": "Mantén esta página enfocada en un único siguiente paso: llamar, escribir o enviar una consulta breve.",
+    "subtitle": "Manten esta pagina enfocada en un unico siguiente paso: llamar, escribir o enviar una consulta breve.",
     "info": {
-      "title": "Información de Contacto",
+      "title": "Informacion de Contacto",
       "location_title": "Zona de Servicio",
-      "contact_title": "Teléfono",
-      "email_title": "Correo Electrónico",
-      "hours_title": "Horario de Atención",
-      "map_placeholder_title": "Módulo de mapa o cobertura",
-      "map_placeholder_text": "Inserta aquí tu Google Map, radio de servicio, dirección del showroom u otra prueba de ubicación.",
-      "location": "Reemplaza con tu dirección comercial o cobertura",
+      "contact_title": "Telefono",
+      "email_title": "Correo Electronico",
+      "hours_title": "Horario de Atencion",
+      "map_placeholder_title": "Modulo de mapa o cobertura",
+      "map_placeholder_text": "Inserta aqui tu Google Map, radio de servicio, direccion del showroom u otra prueba de ubicacion.",
+      "location": "Reemplaza con tu direccion comercial o cobertura",
       "phone": "(000) 000-0000",
       "email": "hello@example.com",
-      "hours": "Reemplaza con tu horario de atención",
-      "languages": "Inglés, Español"
+      "hours": "Reemplaza con tu horario de atencion",
+      "languages": "Ingles, Espanol"
     },
     "form": {
-      "heading": "Envíanos un mensaje",
+      "heading": "Envianos un mensaje",
       "name": "Nombre Completo",
       "name_placeholder": "Ingresa tu nombre completo",
-      "email": "Correo Electrónico",
-      "email_placeholder": "Ingresa tu correo electrónico",
-      "phone": "Teléfono",
-      "phone_placeholder": "Ingresa tu número de teléfono",
+      "email": "Correo Electronico",
+      "email_placeholder": "Ingresa tu correo electronico",
+      "phone": "Telefono",
+      "phone_placeholder": "Ingresa tu numero de telefono",
       "service": "Servicio",
       "service_placeholder": "Selecciona un servicio",
       "service_info": "Consulta General",
       "service_other": "Otro",
       "message": "Mensaje",
-      "message_placeholder": "Cuéntanos qué necesitas",
+      "message_placeholder": "Cuentanos que necesitas",
       "submit": "Enviar Mensaje",
       "sending": "Abriendo borrador de correo...",
-      "success": "El borrador de correo se preparó correctamente.",
+      "success": "El borrador de correo se preparo correctamente.",
       "error": "No se pudo abrir el borrador de correo. Intenta nuevamente."
     }
   },
-  "gallery": {
-    "title": "Galería",
-    "seo_title": "Galería",
-    "seo_description": "Usa este layout para fotos de proyectos, equipo, antes y después o visuales de marca.",
-    "subtitle": "Reemplaza esta galería neutra con imágenes reales de proyectos, equipo o pruebas visuales.",
-    "categories": {
-      "all": "Todos",
-      "category1": "Destacados",
-      "category2": "Proceso",
-      "category3": "Resultados"
-    },
-    "no_items": "Aún no hay elementos para esta categoría.",
-    "items": [
-      {
-        "id": 1,
-        "title": "Espacio Destacado 1",
-        "category": "category1",
-        "description": "Usa esta tarjeta para un proyecto insignia o una imagen hero."
-      },
-      {
-        "id": 2,
-        "title": "Espacio Proceso 1",
-        "category": "category2",
-        "description": "Muestra aquí cómo trabaja tu equipo, cómo prepara o cómo entrega el servicio."
-      },
-      {
-        "id": 3,
-        "title": "Espacio Resultado 1",
-        "category": "category3",
-        "description": "Destaca un resultado final, transformación o trabajo terminado."
-      },
-      {
-        "id": 4,
-        "title": "Espacio Destacado 2",
-        "category": "category1",
-        "description": "Usa una segunda tarjeta destacada para variedad o para una oferta secundaria."
-      },
-      {
-        "id": 5,
-        "title": "Espacio Proceso 2",
-        "category": "category2",
-        "description": "Agrega un detrás de escena, detalle de equipo o momento del flujo de trabajo."
-      },
-      {
-        "id": 6,
-        "title": "Espacio Resultado 2",
-        "category": "category3",
-        "description": "Reserva este espacio para prueba visual, antes y después o entregable final."
-      }
-    ]
-  },
   "privacy": {
-    "title": "Política de Privacidad",
-    "seo_title": "Política de Privacidad",
-    "seo_description": "Texto placeholder de privacidad para la plantilla. Sustituye esta página por tus términos reales de tratamiento de datos antes del lanzamiento.",
-    "intro": "Esta página explica cómo {{name}} puede recopilar, usar y proteger la información de sus visitantes.",
-    "notice_title": "Aviso de plantilla:",
-    "notice_text": "Reemplaza esta política placeholder por un texto legal que coincida con las prácticas reales de tu negocio, tus herramientas y tu jurisdicción antes de publicar.",
+    "title": "Politica de Privacidad",
+    "seo_title": "Politica de Privacidad",
+    "seo_description": "Contenido generico de privacidad para una plantilla de sitio web de servicios.",
+    "intro": "Esta politica de privacidad explica como {{name}} puede recopilar, usar, almacenar y proteger la informacion compartida a traves de este sitio web.",
     "sections": {
       "collection": {
-        "title": "Información que Recopilamos",
-        "body": "Describe aquí los datos de contacto, formularios, eventos analíticos, información de reservas o archivos que recopilas a través del sitio y de tus procesos comerciales."
+        "title": "Informacion que Recopilamos",
+        "body": "Podemos recopilar informacion que los visitantes deciden enviar, como nombres, telefonos, correos electronicos, detalles del servicio y contenido de mensajes. Tambien puede recopilarse informacion tecnica basica, como datos del navegador o tipo de dispositivo, cuando sea necesaria para el funcionamiento y la seguridad del sitio."
       },
       "usage": {
-        "title": "Cómo Usamos la Información",
-        "body": "Explica cómo esa información se utiliza para responder consultas, preparar cotizaciones, programar servicios, dar soporte, hacer seguimiento o gestionar operaciones."
+        "title": "Como Usamos la Informacion",
+        "body": "La informacion puede usarse para responder consultas, preparar cotizaciones, coordinar servicios, mejorar la funcionalidad del sitio, mantener la seguridad y hacer seguimiento a solicitudes comerciales legitimas."
       },
       "sharing": {
         "title": "Servicios de Terceros",
-        "body": "Enumera las herramientas externas que intervienen en hosting, analítica, CRM, pagos, mapas, publicidad o formularios y explica cuándo los datos pueden compartirse con ellas."
+        "body": "La informacion puede ser procesada por proveedores externos de confianza que apoyan el hosting, la entrega de correos, los formularios, la seguridad u otras operaciones esenciales del sitio. Los datos solo se comparten cuando es razonablemente necesario para esas funciones."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "Esta plantilla esta pensada para usar solo cookies necesarias. Esas cookies pueden emplearse para recordar preferencias esenciales del sitio, como ajustes de accesibilidad o la aceptacion del aviso de cookies. Si en el futuro se agregan herramientas opcionales de analitica, publicidad o personalizacion, esta politica debe actualizarse antes de publicar."
       },
       "contact": {
-        "title": "Dudas sobre Privacidad",
-        "body": "Si un visitante tiene preguntas sobre tus prácticas de privacidad, indícale que puede escribir a {{email}} o al canal que uses para cumplimiento o soporte."
+        "title": "Preguntas sobre Privacidad",
+        "body": "Si tienes preguntas sobre privacidad o tratamiento de datos, contactanos en {{email}}."
       }
     }
   },
   "terms": {
-    "title": "Términos del Servicio",
-    "seo_title": "Términos del Servicio",
-    "seo_description": "Texto placeholder de términos para la plantilla. Sustituye esta página por los términos finales que regulan consultas, reservas y uso del sitio.",
-    "intro": "Estos términos describen las reglas base para usar el sitio de {{name}} y solicitar información sobre sus servicios.",
-    "notice_title": "Aviso de plantilla:",
-    "notice_text": "Reemplaza este texto placeholder por términos legales finales que coincidan con tu oferta real, tu proceso, tu zona de servicio, tu esquema de pagos y tu jurisdicción antes del lanzamiento.",
+    "title": "Terminos del Servicio",
+    "seo_title": "Terminos del Servicio",
+    "seo_description": "Contenido generico de terminos para una plantilla de sitio web de servicios.",
+    "intro": "Estos terminos regulan el uso del sitio web de {{name}} y el envio de consultas a traves de el.",
     "sections": {
       "use": {
         "title": "Uso del Sitio Web",
-        "body": "Explica qué puede esperar el visitante del contenido publicado y aclara que los detalles del servicio, disponibilidad y alcance pueden cambiar al actualizar el negocio."
+        "body": "El contenido de este sitio se ofrece con fines informativos generales y puede actualizarse en cualquier momento. Los visitantes se comprometen a usar el sitio de forma legal y a no intentar interferir con su funcionamiento normal."
       },
       "estimates": {
-        "title": "Cotizaciones, Reservas o Consultas",
-        "body": "Aclara que un formulario enviado o una llamada no crean por sí solos un acuerdo vinculante y explica en qué momento se formalizan precio, depósito, agenda o aprobación."
+        "title": "Consultas y Cotizaciones",
+        "body": "Enviar un formulario, mandar un correo o hacer una llamada no crea por si solo un acuerdo vinculante de servicio. El precio, la disponibilidad, los plazos y el alcance deben confirmarse directamente con el negocio."
+      },
+      "intellectual_property": {
+        "title": "Contenido y Propiedad Intelectual",
+        "body": "Salvo que se indique lo contrario, el contenido del sitio, la marca, los textos y los recursos visuales pertenecen al negocio o se usan con permiso. No pueden copiarse, reutilizarse ni redistribuirse sin autorizacion."
       },
       "liability": {
-        "title": "Límites y Responsabilidad",
-        "body": "Usa esta sección para establecer límites razonables sobre exactitud del sitio, herramientas de terceros, disponibilidad y cualquier restricción legal específica de tu servicio."
+        "title": "Limites y Responsabilidad",
+        "body": "Trabajamos para mantener la informacion del sitio util y precisa, pero no garantizamos que cada pagina, funcion o integracion de terceros este siempre completa, actualizada o libre de interrupciones. El uso del sitio queda a discrecion del visitante."
       },
       "contact": {
-        "title": "Dudas sobre estos Términos",
-        "body": "Para preguntas sobre los términos de tu negocio, dirige al visitante a {{email}} o al canal formal que uses para consultas."
+        "title": "Preguntas sobre estos Terminos",
+        "body": "Para preguntas sobre estos terminos, contactanos en {{email}}."
       }
     }
   }

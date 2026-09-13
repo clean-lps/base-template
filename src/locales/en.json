@@ -70,6 +70,7 @@
     "cookie_description": "We use a minimal cookie to remember essential website preferences such as accessibility settings and cookie acknowledgement. No optional analytics or marketing cookies are enabled by default in this template.",
     "cookie_accept": "Understood",
     "cookie_more": "Read the privacy policy",
+    "cookie_button": "Open cookie information",
     "access_button": "Accessibility settings",
     "access_badge": "Accessibility",
     "access_title": "Display settings",
@@ -257,9 +258,9 @@
       "message": "Message",
       "message_placeholder": "Tell us what you need help with",
       "submit": "Send Message",
-      "sending": "Opening email draft...",
-      "success": "Your email draft was prepared successfully.",
-      "error": "We could not open your email draft. Please try again."
+      "sending": "Sending your message...",
+      "success": "Your message has been sent successfully.",
+      "error": "We could not send your message. Please try again."
     }
   },
   "privacy": {

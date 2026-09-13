@@ -54,7 +54,7 @@ function readCookieConsent(): boolean {
 
 export function CookieAccessibility() {
   const { t } = useTranslation();
-  const [cookieAccepted, setCookieAccepted] = useState(readCookieConsent);
+  const [isCookieBannerOpen, setIsCookieBannerOpen] = useState(() => !readCookieConsent());
   const [isAccessibilityOpen, setIsAccessibilityOpen] = useState(false);
   const [cookieBannerHeight, setCookieBannerHeight] = useState(0);
   const [preferences, setPreferences] = useState<AccessibilityPreferences>(
@@ -81,11 +81,11 @@ export function CookieAccessibility() {
 
   const handleCookieAccept = () => {
     window.localStorage.setItem(COOKIE_STORAGE_KEY, "accepted");
-    setCookieAccepted(true);
+    setIsCookieBannerOpen(false);
   };
 
   useEffect(() => {
-    if (cookieAccepted || !cookieBannerRef.current) {
+    if (!isCookieBannerOpen || !cookieBannerRef.current) {
       setCookieBannerHeight(0);
       return;
     }
@@ -109,14 +109,15 @@ export function CookieAccessibility() {
       resizeObserver.disconnect();
       window.removeEventListener("resize", updateBannerHeight);
     };
-  }, [cookieAccepted]);
+  }, [isCookieBannerOpen]);
 
-  const floatingOffset = cookieAccepted ? 16 : cookieBannerHeight + 24;
-  const panelOffset = floatingOffset + 64;
+  const floatingOffset = isCookieBannerOpen ? cookieBannerHeight + 24 : 16;
+  const cookieButtonOffset = floatingOffset + 72;
+  const panelOffset = cookieButtonOffset + 64;
 
   return (
     <>
-      {!cookieAccepted && (
+      {isCookieBannerOpen && (
         <div
           ref={cookieBannerRef}
           className="fixed inset-x-4 bottom-4 z-[70] mx-auto max-w-3xl rounded-[1.75rem] border border-(--color-border-light) bg-(--color-surface) p-5 shadow-[0_18px_45px_rgba(0,0,0,0.16)] md:inset-x-6"
@@ -152,6 +153,9 @@ export function CookieAccessibility() {
           </div>
         </div>
       )}
+      <div className="fixed left-4 z-[60] md:left-6" style={{ bottom: `${cookieButtonOffset}px` }}>
+        <button type="button" onClick={() => setIsCookieBannerOpen(true)} className="flex h-14 w-14 items-center justify-center rounded-full bg-(--color-primary) text-(--color-text-inverse) shadow-[0_16px_35px_rgba(0,0,0,0.22)]" aria-label={t("cookie_accessibility.cookie_button")}><svg className="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M14.2 3.4a8.5 8.5 0 00-9.8 10.9 8.5 8.5 0 0013.5 4.1 8.5 8.5 0 001.9-10.8 3.4 3.4 0 01-5.6-4.2z" /><circle cx="9" cy="10" r="0.8" fill="currentColor" stroke="none" /><circle cx="14.4" cy="13.6" r="0.8" fill="currentColor" stroke="none" /></svg></button>
+      </div>
 
       <div
         className="fixed left-4 z-[60] md:left-6"

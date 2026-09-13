@@ -70,6 +70,7 @@
     "cookie_description": "Usamos una cookie minima para recordar preferencias esenciales del sitio, como ajustes de accesibilidad y la aceptacion del aviso de cookies. Esta plantilla no activa cookies opcionales de analitica o marketing por defecto.",
     "cookie_accept": "Entendido",
     "cookie_more": "Leer politica de privacidad",
+    "cookie_button": "Abrir información sobre cookies",
     "access_button": "Ajustes de accesibilidad",
     "access_badge": "Accesibilidad",
     "access_title": "Ajustes de visualizacion",
@@ -257,9 +258,9 @@
       "message": "Mensaje",
       "message_placeholder": "Cuentanos que necesitas",
       "submit": "Enviar Mensaje",
-      "sending": "Abriendo borrador de correo...",
-      "success": "El borrador de correo se preparo correctamente.",
-      "error": "No se pudo abrir el borrador de correo. Intenta nuevamente."
+      "sending": "Enviando tu mensaje...",
+      "success": "Tu mensaje se envió correctamente.",
+      "error": "No pudimos enviar tu mensaje. Inténtalo de nuevo."
     }
   },
   "privacy": {

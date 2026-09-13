@@ -9,6 +9,7 @@ import {
   getLocalizedContactLocation,
   getServiceOptions,
 } from "@/config/constants";
+import { sendContactEmail } from "@/lib/mail-service";
 
 const MapWidget: React.FC = () => {
   const { t } = useTranslation();
@@ -124,14 +125,12 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
     });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus("loading");
 
     try {
-      const subject = encodeURIComponent(
-        `${t("contact.form.service")}: ${formData.service || t("contact.title")}`,
-      );
+      const subject = `${t("contact.form.service")}: ${formData.service || t("contact.title")}`;
       const bodyText = `
 ${t("contact.form.name")}: ${formData.name}
 ${t("contact.form.email")}: ${formData.email}
@@ -141,10 +140,7 @@ ${t("contact.form.service")}: ${formData.service}
 --- ${t("contact.form.message")} ---
 ${formData.message}
       `.trim();
-      const body = encodeURIComponent(bodyText);
-      const mailtoUrl = `mailto:${CONTACT_INFO.EMAIL}?subject=${subject}&body=${body}`;
-
-      window.open(mailtoUrl, "_blank");
+      await sendContactEmail({ to: CONTACT_INFO.EMAIL, subject, text: bodyText, replyTo: formData.email, fromName: formData.name });
 
       setStatus("success");
       setFormData({

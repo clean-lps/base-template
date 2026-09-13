@@ -93,7 +93,7 @@ const whatsappDigits = whatsappRaw.replace(/[^\d]/g, "");
 
 export const CONTACT_INFO = {
   /** TODO: Update with actual business email */
-  EMAIL: TEMPLATE_PLACEHOLDER_EMAIL,
+  EMAIL: import.meta.env.VITE_CONTACT_EMAIL || TEMPLATE_PLACEHOLDER_EMAIL,
 
   // Phone
   PHONE_DISPLAY: phoneRaw,

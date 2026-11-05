@@ -125,6 +125,21 @@ export const CONTACT_INFO = {
   AGENCY_NAME: "CDM Marketing",
 } as const;
 
+// ============================================
+// CONTACT FORM DELIVERY
+// ============================================
+/**
+ * Mail backend that delivers contact form submissions by email.
+ * Plain (non-encrypted) JSON mode: POST { to, subject, text, replyTo, fromName }.
+ * API docs: https://mail.crescendodigiatlmarketingagency.com
+ */
+export const CONTACT_FORM = {
+  ENDPOINT: "https://mail.crescendodigiatlmarketingagency.com/api/send",
+
+  /** TODO: address that receives contact form submissions */
+  RECIPIENT: "livdev.rguez@gmail.com",
+} as const;
+
 const normalizedBusinessUrl = BUSINESS_INFO.URL.replace(/\/+$/, "");
 
 const hasTemplatePlaceholders = [

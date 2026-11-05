@@ -4,6 +4,7 @@ import { useSearchParams } from "react-router-dom";
 
 import {
   APP_SERVICES,
+  CONTACT_FORM,
   CONTACT_INFO,
   getLocalizedContactHours,
   getLocalizedContactLocation,
@@ -127,22 +128,52 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    if (status === "loading") return;
+
     setStatus("loading");
 
+    const serviceLabel =
+      serviceOptions.find((opt) => opt.value === formData.service)?.label ??
+      formData.service;
+    const bodyText = [
+      `${t("contact.form.name")}: ${formData.name}`,
+      `${t("contact.form.email")}: ${formData.email}`,
+      `${t("contact.form.phone")}: ${formData.phone}`,
+      `${t("contact.form.service")}: ${serviceLabel}`,
+      "",
+      `${t("contact.form.message")}:`,
+      formData.message,
+    ].join("\n");
+
     try {
-      const subject = `${t("contact.form.service")}: ${formData.service || t("contact.title")}`;
-      const bodyText = `
-${t("contact.form.name")}: ${formData.name}
-${t("contact.form.email")}: ${formData.email}
-${t("contact.form.phone")}: ${formData.phone}
-${t("contact.form.service")}: ${formData.service}
+      const subject = `${t("contact.form.service")}: ${serviceLabel || t("contact.title")}`;
 
---- ${t("contact.form.message")} ---
-${formData.message}
-      `.trim();
-      await sendContactEmail({ to: CONTACT_INFO.EMAIL, subject, text: bodyText, replyTo: formData.email, fromName: formData.name });
+      try {
+        const response = await fetch(CONTACT_FORM.ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            to: CONTACT_FORM.RECIPIENT,
+            subject,
+            text: bodyText,
+            replyTo: formData.email,
+            fromName: formData.name,
+          }),
+        });
 
-      setStatus("success");
+        if (!response.ok) {
+          throw new Error(`Mail backend responded with ${response.status}`);
+        }
+      } catch {
+        await sendContactEmail({
+          to: CONTACT_INFO.EMAIL,
+          subject,
+          text: bodyText,
+          replyTo: formData.email,
+          fromName: formData.name,
+        });
+      }
       setFormData({
         name: "",
         email: "",
@@ -150,10 +181,11 @@ ${formData.message}
         service: "",
         message: "",
       });
-      setTimeout(() => setStatus("idle"), 3000);
+      setStatus("success");
+      setTimeout(() => setStatus("idle"), 4000);
     } catch {
       setStatus("error");
-      setTimeout(() => setStatus("idle"), 3000);
+      setTimeout(() => setStatus("idle"), 4000);
     }
   };
 
@@ -644,7 +676,8 @@ ${formData.message}
           </div>
         </div>
 
-        <div
+        <form
+          onSubmit={handleSubmit}
           className={`${formCardClassName} template-reveal template-reveal-delay-1`}
         >
           <div className="absolute top-0 right-0 w-24 h-24 bg-(--color-primary)/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
@@ -724,7 +757,7 @@ ${formData.message}
               ? t("contact.form.sending")
               : t("contact.form.submit")}
           </button>
-        </div>
+        </form>
 
         <div className="mt-10 rounded-3xl overflow-hidden template-reveal template-reveal-delay-2">
           <MapWidget />

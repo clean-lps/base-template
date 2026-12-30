@@ -15,7 +15,7 @@ Welcome to the base-web template! Follow this checklist before deploying your la
 
 ### 1.2 Update Contact Information
 
-- [ ] **CONTACT_INFO.EMAIL** → Your actual email address
+- [ ] **CONTACT_INFO.EMAIL** → The client's email address. It also receives the contact form submissions; until it is set, the form shows an error instead of sending
 - [ ] **phoneRaw** → Your phone number (displayed format)
 - [ ] **whatsappRaw** → Your WhatsApp number (digits only)
 - [ ] **CONTACT_INFO.SOCIAL.INSTAGRAM** → Your Instagram profile URL

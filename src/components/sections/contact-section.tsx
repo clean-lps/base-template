@@ -147,6 +147,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
     ].join("\n");
 
     try {
+      if (!CONTACT_FORM.IS_CONFIGURED) {
+        throw new Error("Contact form has no recipient: set CONTACT_INFO.EMAIL");
+      }
+
       const subject = `${t("contact.form.service")}: ${serviceLabel || t("contact.title")}`;
 
       try {

@@ -136,8 +136,14 @@ export const CONTACT_INFO = {
 export const CONTACT_FORM = {
   ENDPOINT: "https://mail.crescendodigiatlmarketingagency.com/api/send",
 
-  /** TODO: address that receives contact form submissions */
-  RECIPIENT: "livdev.rguez@gmail.com",
+  /**
+   * Inbox that receives the submissions: always the client's own email.
+   * Set it once in CONTACT_INFO.EMAIL; never hardcode a developer address.
+   */
+  RECIPIENT: CONTACT_INFO.EMAIL,
+
+  /** False while CONTACT_INFO.EMAIL is still the template placeholder. */
+  IS_CONFIGURED: CONTACT_INFO.EMAIL !== TEMPLATE_PLACEHOLDER_EMAIL,
 } as const;
 
 const normalizedBusinessUrl = BUSINESS_INFO.URL.replace(/\/+$/, "");
